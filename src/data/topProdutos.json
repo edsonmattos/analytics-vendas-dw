@@ -1,6 +1,7 @@
 [
   {
-    "produto": "Chapa HDF Nogueira 25mm 2750x1850 Mod. 2582",
+    "id": 1,
+    "produto": "Chapa Cinza 25mm",
     "categoria": "Chapas",
     "numeroVendas": 17342,
     "valorTotal": 39088844.74,
@@ -10,7 +11,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Freijó 18mm 2750x1850 Mod. 8921",
+    "id": 2,
+    "produto": "Painel Rosa 18mm",
     "categoria": "Chapas",
     "numeroVendas": 13362,
     "valorTotal": 25513819.45,
@@ -20,7 +22,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Nogueira 25mm 2750x1850 Mod. 3669",
+    "id": 3,
+    "produto": "Painel Amarelo 25mm",
     "categoria": "Chapas",
     "numeroVendas": 11162,
     "valorTotal": 19304717.26,
@@ -30,7 +33,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Nogueira 9mm 2750x1850 Mod. 9733",
+    "id": 4,
+    "produto": "Painel Marrom 9mm",
     "categoria": "Chapas",
     "numeroVendas": 9633,
     "valorTotal": 17646205.52,
@@ -40,7 +44,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Carvalho 18mm 2750x1850 Mod. 4681",
+    "id": 5,
+    "produto": "Painel Cinza 18mm",
     "categoria": "Chapas",
     "numeroVendas": 6290,
     "valorTotal": 12948893.95,
@@ -50,7 +55,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Amadeirado 18mm 2750x1850 Mod. 8472",
+    "id": 6,
+    "produto": "Chapa Cinza 18mm",
     "categoria": "Chapas",
     "numeroVendas": 14226,
     "valorTotal": 10861040.49,
@@ -60,7 +66,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDP Branco 18mm 2750x1850 Mod. 7208",
+    "id": 7,
+    "produto": "Chapa Bege 18mm",
     "categoria": "Chapas",
     "numeroVendas": 3678,
     "valorTotal": 8894825.9,
@@ -70,7 +77,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Cromado 9mm 2750x1850 Mod. 5471",
+    "id": 8,
+    "produto": "Painel Preto 9mm",
     "categoria": "Chapas",
     "numeroVendas": 8057,
     "valorTotal": 8336629.55,
@@ -80,7 +88,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Compensado Louro Freijó 18mm 2750x1850 Mod. 5329",
+    "id": 9,
+    "produto": "Compensado Branco 18mm",
     "categoria": "Chapas",
     "numeroVendas": 8247,
     "valorTotal": 6546436.75,
@@ -90,7 +99,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Carvalho 25mm 2750x1850 Mod. 7359",
+    "id": 10,
+    "produto": "Chapa Branco 25mm",
     "categoria": "Chapas",
     "numeroVendas": 3330,
     "valorTotal": 6218452.8,
@@ -100,7 +110,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Off White 18mm 2750x1850 Mod. 9379",
+    "id": 11,
+    "produto": "Chapa Bege 18mm",
     "categoria": "Chapas",
     "numeroVendas": 5981,
     "valorTotal": 6187031.47,
@@ -110,7 +121,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Amadeirado 15mm 2750x1850 Mod. 5850",
+    "id": 12,
+    "produto": "Chapa Cinza 15mm",
     "categoria": "Chapas",
     "numeroVendas": 6705,
     "valorTotal": 6154388.94,
@@ -120,7 +132,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Freijó 15mm 2750x1850 Mod. 836",
+    "id": 13,
+    "produto": "Chapa Roxo 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2065,
     "valorTotal": 5608639.04,
@@ -130,7 +143,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Compensado Bronze 18mm 2750x1850 Mod. 2179",
+    "id": 14,
+    "produto": "Compensado Laranja 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1184,
     "valorTotal": 5326943.57,
@@ -140,7 +154,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Inox 6mm 2750x1850 Mod. 4138",
+    "id": 15,
+    "produto": "Chapa Bege 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1998,
     "valorTotal": 5009846.83,
@@ -150,7 +165,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDP Branco 9mm 2750x1850 Mod. 8813",
+    "id": 16,
+    "produto": "Chapa Marrom 9mm",
     "categoria": "Chapas",
     "numeroVendas": 3489,
     "valorTotal": 4765530.02,
@@ -160,7 +176,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Louro Freijó 15mm 2750x1850 Mod. 7440",
+    "id": 17,
+    "produto": "Chapa Branco 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1156,
     "valorTotal": 4611993.24,
@@ -170,7 +187,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Branco TX 15mm 2750x1850 Mod. 6641",
+    "id": 18,
+    "produto": "Painel Branco 15mm",
     "categoria": "Chapas",
     "numeroVendas": 5463,
     "valorTotal": 4600379.02,
@@ -180,7 +198,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Areia 15mm 2750x1850 Mod. 2797",
+    "id": 19,
+    "produto": "Chapa Bege 15mm",
     "categoria": "Chapas",
     "numeroVendas": 5470,
     "valorTotal": 4223359.29,
@@ -190,7 +209,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Cinza Grafite 18mm 2750x1850 Mod. 129",
+    "id": 20,
+    "produto": "Chapa Vermelho 18mm",
     "categoria": "Chapas",
     "numeroVendas": 2216,
     "valorTotal": 4155656.13,
@@ -200,7 +220,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Cinza Grafite 6mm 2750x1850 Mod. 9609",
+    "id": 21,
+    "produto": "Painel Azul 6mm",
     "categoria": "Chapas",
     "numeroVendas": 3658,
     "valorTotal": 4098282.23,
@@ -210,7 +231,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDP Areia 15mm 2750x1850 Mod. 1078",
+    "id": 22,
+    "produto": "Chapa Vermelho 15mm",
     "categoria": "Chapas",
     "numeroVendas": 3502,
     "valorTotal": 4062048.74,
@@ -220,7 +242,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Louro Freijó 6mm 2750x1850 Mod. 3068",
+    "id": 23,
+    "produto": "Chapa Azul 6mm",
     "categoria": "Chapas",
     "numeroVendas": 67,
     "valorTotal": 3956317.85,
@@ -230,7 +253,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDP Cinza Grafite 25mm 2750x1850 Mod. 8340",
+    "id": 24,
+    "produto": "Chapa Branco 25mm",
     "categoria": "Chapas",
     "numeroVendas": 4492,
     "valorTotal": 3922002.75,
@@ -240,7 +264,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Natural 25mm 2750x1850 Mod. 8835",
+    "id": 25,
+    "produto": "Painel Cinza 25mm",
     "categoria": "Chapas",
     "numeroVendas": 2097,
     "valorTotal": 3741995.34,
@@ -250,7 +275,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Carvalho 15mm 2750x1850 Mod. 8891",
+    "id": 26,
+    "produto": "Chapa Roxo 15mm",
     "categoria": "Chapas",
     "numeroVendas": 3630,
     "valorTotal": 3608222.37,
@@ -260,7 +286,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Off White 6mm 2750x1850 Mod. 5621",
+    "id": 27,
+    "produto": "Chapa Amarelo 6mm",
     "categoria": "Chapas",
     "numeroVendas": 72,
     "valorTotal": 3527476.85,
@@ -270,7 +297,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Compensado Areia 6mm 2750x1850 Mod. 8297",
+    "id": 28,
+    "produto": "Compensado Laranja 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1025,
     "valorTotal": 3298961.15,
@@ -280,7 +308,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Areia 9mm 2750x1850 Mod. 4885",
+    "id": 29,
+    "produto": "Chapa Vermelho 9mm",
     "categoria": "Chapas",
     "numeroVendas": 55,
     "valorTotal": 3250645.92,
@@ -290,7 +319,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Louro Freijó 6mm 2750x1850 Mod. 3670",
+    "id": 30,
+    "produto": "Chapa Rosa 6mm",
     "categoria": "Chapas",
     "numeroVendas": 3277,
     "valorTotal": 3078046.18,
@@ -300,7 +330,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Branco 15mm 2750x1850 Mod. 530",
+    "id": 31,
+    "produto": "Chapa Bege 15mm",
     "categoria": "Chapas",
     "numeroVendas": 3005,
     "valorTotal": 3018270.96,
@@ -310,7 +341,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Bronze 15mm 2750x1850 Mod. 448",
+    "id": 32,
+    "produto": "Chapa Laranja 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2877,
     "valorTotal": 2954985.23,
@@ -320,7 +352,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Preto 6mm 2750x1850 Mod. 184",
+    "id": 33,
+    "produto": "Chapa Rosa 6mm",
     "categoria": "Chapas",
     "numeroVendas": 3125,
     "valorTotal": 2949997.52,
@@ -330,7 +363,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Freijó 15mm 2750x1850 Mod. 9630",
+    "id": 34,
+    "produto": "Chapa Rosa 15mm",
     "categoria": "Chapas",
     "numeroVendas": 996,
     "valorTotal": 2791343.86,
@@ -340,7 +374,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Freijó 15mm 2750x1850 Mod. 3951",
+    "id": 35,
+    "produto": "Painel Roxo 15mm",
     "categoria": "Chapas",
     "numeroVendas": 3471,
     "valorTotal": 2697533.17,
@@ -350,7 +385,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDP Freijó 18mm 2750x1850 Mod. 8188",
+    "id": 36,
+    "produto": "Chapa Verde 18mm",
     "categoria": "Chapas",
     "numeroVendas": 2929,
     "valorTotal": 2505327.53,
@@ -360,7 +396,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Compensado Branco 15mm 2750x1850 Mod. 8415",
+    "id": 37,
+    "produto": "Compensado Preto 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2999,
     "valorTotal": 2466034.66,
@@ -370,7 +407,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Areia 6mm 2750x1850 Mod. 6750",
+    "id": 38,
+    "produto": "Chapa Marrom 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1483,
     "valorTotal": 2438449.2,
@@ -380,7 +418,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Compensado Natural 15mm 2750x1850 Mod. 8551",
+    "id": 39,
+    "produto": "Compensado Laranja 15mm",
     "categoria": "Chapas",
     "numeroVendas": 891,
     "valorTotal": 2356344.98,
@@ -390,7 +429,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Amadeirado 18mm 2750x1850 Mod. 6398",
+    "id": 40,
+    "produto": "Chapa Verde 18mm",
     "categoria": "Chapas",
     "numeroVendas": 2557,
     "valorTotal": 2353522.17,
@@ -400,7 +440,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Louro Freijó 6mm 2750x1850 Mod. 2520",
+    "id": 41,
+    "produto": "Chapa Marrom 6mm",
     "categoria": "Chapas",
     "numeroVendas": 2272,
     "valorTotal": 2330096.49,
@@ -410,7 +451,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Cinza Grafite 6mm 2750x1850 Mod. 5227",
+    "id": 42,
+    "produto": "Painel Roxo 6mm",
     "categoria": "Chapas",
     "numeroVendas": 2484,
     "valorTotal": 2280278.29,
@@ -420,7 +462,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Off White 9mm 2750x1850 Mod. 1348",
+    "id": 43,
+    "produto": "Chapa Branco 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1505,
     "valorTotal": 2174105.61,
@@ -430,7 +473,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Cinza Grafite 15mm 2750x1850 Mod. 1002",
+    "id": 44,
+    "produto": "Chapa Azul 15mm",
     "categoria": "Chapas",
     "numeroVendas": 810,
     "valorTotal": 2173082.77,
@@ -440,7 +484,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Freijó 9mm 2750x1850 Mod. 6672",
+    "id": 45,
+    "produto": "Chapa Marrom 9mm",
     "categoria": "Chapas",
     "numeroVendas": 91,
     "valorTotal": 2164350.76,
@@ -450,7 +495,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Painel OSB Bronze 9mm 2750x1850 Mod. 2043",
+    "id": 46,
+    "produto": "Painel Rosa 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1547,
     "valorTotal": 2162775.7,
@@ -460,7 +506,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Ultra Bronze 15mm 2750x1850 Mod. 4102",
+    "id": 47,
+    "produto": "Chapa Verde 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1840,
     "valorTotal": 1922759.23,
@@ -470,7 +517,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa HDF Cromado 25mm 2750x1850 Mod. 6074",
+    "id": 48,
+    "produto": "Chapa Roxo 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1028,
     "valorTotal": 1893608.89,
@@ -480,7 +528,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Louro Freijó 25mm 2750x1850 Mod. 7042",
+    "id": 49,
+    "produto": "Chapa Preto 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1656,
     "valorTotal": 1893176.8,
@@ -490,7 +539,8 @@
     "classeAbc": "A"
   },
   {
-    "produto": "Chapa MDF Preto 25mm 2750x1850 Mod. 8957",
+    "id": 50,
+    "produto": "Chapa Roxo 25mm",
     "categoria": "Chapas",
     "numeroVendas": 2259,
     "valorTotal": 1879690.08,
@@ -500,7 +550,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Maquina Industrial Mod. 294",
+    "id": 51,
+    "produto": "Maquina Marrom",
     "categoria": "Máquinas",
     "numeroVendas": 19,
     "valorTotal": 1825400.11,
@@ -510,7 +561,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Louro Freijó 25mm 2750x1850 Mod. 4316",
+    "id": 52,
+    "produto": "Chapa Rosa 25mm",
     "categoria": "Chapas",
     "numeroVendas": 2226,
     "valorTotal": 1799886.66,
@@ -520,7 +572,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Amadeirado 15mm 2750x1850 Mod. 4817",
+    "id": 53,
+    "produto": "Chapa Rosa 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2155,
     "valorTotal": 1779000.32,
@@ -530,7 +583,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Freijó 6mm 2750x1850 Mod. 4714",
+    "id": 54,
+    "produto": "Chapa Laranja 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1931,
     "valorTotal": 1757808.14,
@@ -540,7 +594,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Louro Freijó 25mm 2750x1850 Mod. 6562",
+    "id": 55,
+    "produto": "Chapa Roxo 25mm",
     "categoria": "Chapas",
     "numeroVendas": 2238,
     "valorTotal": 1747147.89,
@@ -550,7 +605,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa HDF Amadeirado 6mm 2750x1850 Mod. 6944",
+    "id": 56,
+    "produto": "Chapa Branco 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1387,
     "valorTotal": 1746995.28,
@@ -560,7 +616,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Areia 25mm 2750x1850 Mod. 858",
+    "id": 57,
+    "produto": "Chapa Azul 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1356,
     "valorTotal": 1738300.13,
@@ -570,7 +627,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Compensado Preto 6mm 2750x1850 Mod. 9681",
+    "id": 58,
+    "produto": "Compensado Bege 6mm",
     "categoria": "Chapas",
     "numeroVendas": 2088,
     "valorTotal": 1711151.51,
@@ -580,7 +638,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Off White 25mm 2750x1850 Mod. 7169",
+    "id": 59,
+    "produto": "Chapa Azul 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1814,
     "valorTotal": 1675713.11,
@@ -590,7 +649,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Painel OSB Carvalho 6mm 2750x1850 Mod. 8581",
+    "id": 60,
+    "produto": "Painel Cinza 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1612,
     "valorTotal": 1670545.65,
@@ -600,7 +660,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Off White 18mm 2750x1850 Mod. 1274",
+    "id": 61,
+    "produto": "Chapa Laranja 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1564,
     "valorTotal": 1636010.81,
@@ -610,7 +671,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Areia 15mm 2750x1850 Mod. 8124",
+    "id": 62,
+    "produto": "Chapa Verde 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2337,
     "valorTotal": 1612999.02,
@@ -620,7 +682,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Carvalho 6mm 2750x1850 Mod. 7665",
+    "id": 63,
+    "produto": "Chapa Roxo 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1981,
     "valorTotal": 1607690.95,
@@ -630,7 +693,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Carvalho 6mm 2750x1850 Mod. 5944",
+    "id": 64,
+    "produto": "Chapa Vermelho 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1838,
     "valorTotal": 1607651.98,
@@ -640,7 +704,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Natural 6mm 2750x1850 Mod. 8547",
+    "id": 65,
+    "produto": "Chapa Bege 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1452,
     "valorTotal": 1583058.44,
@@ -650,7 +715,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa HDF Amadeirado 18mm 2750x1850 Mod. 8366",
+    "id": 66,
+    "produto": "Chapa Roxo 18mm",
     "categoria": "Chapas",
     "numeroVendas": 624,
     "valorTotal": 1566255.83,
@@ -660,7 +726,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Inox 15mm 2750x1850 Mod. 1722",
+    "id": 67,
+    "produto": "Chapa Roxo 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1259,
     "valorTotal": 1566187.83,
@@ -670,7 +737,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Cinza Grafite 18mm 2750x1850 Mod. 1712",
+    "id": 68,
+    "produto": "Chapa Verde 18mm",
     "categoria": "Chapas",
     "numeroVendas": 2488,
     "valorTotal": 1552912.41,
@@ -680,7 +748,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Painel OSB Cinza Grafite 25mm 2750x1850 Mod. 2309",
+    "id": 69,
+    "produto": "Painel Rosa 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1523,
     "valorTotal": 1525110.85,
@@ -690,7 +759,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Painel OSB Cromado 15mm 2750x1850 Mod. 1845",
+    "id": 70,
+    "produto": "Painel Vermelho 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1611,
     "valorTotal": 1508661.12,
@@ -700,7 +770,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Carvalho 25mm 2750x1850 Mod. 3463",
+    "id": 71,
+    "produto": "Chapa Rosa 25mm",
     "categoria": "Chapas",
     "numeroVendas": 792,
     "valorTotal": 1478443.62,
@@ -710,7 +781,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Areia 9mm 2750x1850 Mod. 5790",
+    "id": 72,
+    "produto": "Chapa Roxo 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1846,
     "valorTotal": 1471471.56,
@@ -720,7 +792,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Compensado Preto 18mm 2750x1850 Mod. 7899",
+    "id": 73,
+    "produto": "Compensado Cinza 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1306,
     "valorTotal": 1452571.46,
@@ -730,7 +803,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Carvalho 15mm 2750x1850 Mod. 1990",
+    "id": 74,
+    "produto": "Chapa Rosa 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1370,
     "valorTotal": 1446396.01,
@@ -740,7 +814,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Dobradiça Cinza Grafite 1kg Mod. 6743",
+    "id": 75,
+    "produto": "Dobradiça Cinza 1kg",
     "categoria": "Acessórios",
     "numeroVendas": 5425,
     "valorTotal": 1415426.05,
@@ -750,7 +825,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Compensado Off White 18mm 2750x1850 Mod. 8745",
+    "id": 76,
+    "produto": "Compensado Vermelho 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1619,
     "valorTotal": 1415190.92,
@@ -760,7 +836,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Freijó 25mm 2750x1850 Mod. 8535",
+    "id": 77,
+    "produto": "Chapa Verde 25mm",
     "categoria": "Chapas",
     "numeroVendas": 2911,
     "valorTotal": 1408591.53,
@@ -770,7 +847,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Compensado Cromado 9mm 2750x1850 Mod. 3359",
+    "id": 78,
+    "produto": "Compensado Verde 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1638,
     "valorTotal": 1408398.88,
@@ -780,7 +858,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Bronze 6mm 2750x1850 Mod. 9362",
+    "id": 79,
+    "produto": "Chapa Preto 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1498,
     "valorTotal": 1384990.14,
@@ -790,7 +869,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDP Natural 6mm 2750x1850 Mod. 6650",
+    "id": 80,
+    "produto": "Chapa Azul 6mm",
     "categoria": "Chapas",
     "numeroVendas": 499,
     "valorTotal": 1381304.67,
@@ -800,7 +880,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Painel OSB Branco 6mm 2750x1850 Mod. 195",
+    "id": 81,
+    "produto": "Painel Rosa 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1146,
     "valorTotal": 1376165.15,
@@ -810,7 +891,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa HDF Branco 18mm 2750x1850 Mod. 2594",
+    "id": 82,
+    "produto": "Chapa Bege 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1171,
     "valorTotal": 1346572.27,
@@ -820,7 +902,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Branco 9mm 2750x1850 Mod. 2903",
+    "id": 83,
+    "produto": "Chapa Roxo 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1557,
     "valorTotal": 1341315.09,
@@ -830,7 +913,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Ultra Branco TX 18mm 2750x1850 Mod. 6424",
+    "id": 84,
+    "produto": "Chapa Roxo 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1413,
     "valorTotal": 1303237.14,
@@ -840,7 +924,8 @@
     "classeAbc": "B"
   },
   {
-    "produto": "Chapa MDF Off White 9mm 2750x1850 Mod. 3544",
+    "id": 85,
+    "produto": "Chapa Branco 9mm",
     "categoria": "Chapas",
     "numeroVendas": 2317,
     "valorTotal": 1287940.62,
@@ -850,7 +935,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Compensado Amadeirado 9mm 2750x1850 Mod. 599",
+    "id": 86,
+    "produto": "Compensado Preto 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1482,
     "valorTotal": 1283789.46,
@@ -860,7 +946,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDF Branco 15mm 2750x1850 Mod. 4395",
+    "id": 87,
+    "produto": "Chapa Vermelho 15mm",
     "categoria": "Chapas",
     "numeroVendas": 2705,
     "valorTotal": 1262592.41,
@@ -870,7 +957,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa HDF Freijó 9mm 2750x1850 Mod. 8287",
+    "id": 88,
+    "produto": "Chapa Preto 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1962,
     "valorTotal": 1240694.05,
@@ -880,7 +968,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDF Ultra Cromado 6mm 2750x1850 Mod. 332",
+    "id": 89,
+    "produto": "Chapa Cinza 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1550,
     "valorTotal": 1215286.61,
@@ -890,7 +979,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDF Branco 25mm 2750x1850 Mod. 5917",
+    "id": 90,
+    "produto": "Chapa Preto 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1310,
     "valorTotal": 1213584.18,
@@ -900,7 +990,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa HDF Inox 18mm 2750x1850 Mod. 146",
+    "id": 91,
+    "produto": "Chapa Branco 18mm",
     "categoria": "Chapas",
     "numeroVendas": 1020,
     "valorTotal": 1187998.04,
@@ -910,7 +1001,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDF Ultra Preto 6mm 2750x1850 Mod. 5596",
+    "id": 92,
+    "produto": "Chapa Rosa 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1377,
     "valorTotal": 1175670.11,
@@ -920,7 +1012,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Painel OSB Louro Freijó 15mm 2750x1850 Mod. 5397",
+    "id": 93,
+    "produto": "Painel Verde 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1238,
     "valorTotal": 1152423.56,
@@ -930,7 +1023,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDP Freijó 6mm 2750x1850 Mod. 1392",
+    "id": 94,
+    "produto": "Chapa Preto 6mm",
     "categoria": "Chapas",
     "numeroVendas": 619,
     "valorTotal": 1145723.78,
@@ -940,7 +1034,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Compensado Off White 9mm 2750x1850 Mod. 633",
+    "id": 95,
+    "produto": "Compensado Preto 9mm",
     "categoria": "Chapas",
     "numeroVendas": 1060,
     "valorTotal": 1135519.6,
@@ -950,7 +1045,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Painel OSB Nogueira 15mm 2750x1850 Mod. 4125",
+    "id": 96,
+    "produto": "Painel Verde 15mm",
     "categoria": "Chapas",
     "numeroVendas": 1520,
     "valorTotal": 1124514.83,
@@ -960,7 +1056,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Painel OSB Cromado 25mm 2750x1850 Mod. 3531",
+    "id": 97,
+    "produto": "Painel Verde 25mm",
     "categoria": "Chapas",
     "numeroVendas": 1132,
     "valorTotal": 1116094.01,
@@ -970,7 +1067,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Compensado Bronze 9mm 2750x1850 Mod. 2059",
+    "id": 98,
+    "produto": "Compensado Roxo 9mm",
     "categoria": "Chapas",
     "numeroVendas": 827,
     "valorTotal": 1073083.29,
@@ -980,7 +1078,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa MDF Amadeirado 6mm 2750x1850 Mod. 4181",
+    "id": 99,
+    "produto": "Chapa Cinza 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1154,
     "valorTotal": 1063693.1,
@@ -990,7 +1089,8 @@
     "classeAbc": "C"
   },
   {
-    "produto": "Chapa HDF Off White 6mm 2750x1850 Mod. 8728",
+    "id": 100,
+    "produto": "Chapa Amarelo 6mm",
     "categoria": "Chapas",
     "numeroVendas": 1477,
     "valorTotal": 1049098.21,

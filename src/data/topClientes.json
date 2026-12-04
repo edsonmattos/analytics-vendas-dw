@@ -1,349 +1,349 @@
 [
   {
-    "cliente": "Michele Lopes Camargo",
+    "cliente": "Carlos Costa",
     "ramo": "Revenda",
     "numeroCompras": 4553,
     "valorTotal": 11685111.51,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "União Comércio de Móveis S.A.",
+    "cliente": "Marcelo Lima",
     "ramo": "Marcenaria",
     "numeroCompras": 153,
     "valorTotal": 8428651.89,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Marcenaria Nativa Ltda",
+    "cliente": "Ana Teixeira",
     "ramo": "Revenda",
     "numeroCompras": 4359,
     "valorTotal": 5739137.68,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Ápice Móveis Planejados Ltda",
+    "cliente": "Fernanda Pinto",
     "ramo": "Industria",
     "numeroCompras": 69,
     "valorTotal": 4424860.29,
     "ultimaCompra": "2025-12-11"
   },
   {
-    "cliente": "Bela Vista Comércio de Móveis Ltda",
+    "cliente": "Rodrigo Santos",
     "ramo": "Marcenaria",
     "numeroCompras": 332,
     "valorTotal": 3243364.99,
     "ultimaCompra": "2026-06-19"
   },
   {
-    "cliente": "Planalto Materiais de Construção Ltda",
+    "cliente": "Juliana Araújo",
     "ramo": "Marcenaria",
     "numeroCompras": 244,
     "valorTotal": 2521698.29,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Serralheria Jequitibá Ltda",
+    "cliente": "Bruno Cardoso",
     "ramo": "Revenda",
     "numeroCompras": 787,
     "valorTotal": 2385206.84,
     "ultimaCompra": "2026-06-22"
   },
   {
-    "cliente": "Móveis Cardoso Ltda",
+    "cliente": "Patrícia Freitas",
     "ramo": "Industria",
     "numeroCompras": 862,
     "valorTotal": 2338015.25,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Real Indústria e Comércio Ltda",
+    "cliente": "Felipe Souza",
     "ramo": "Industria",
     "numeroCompras": 63,
     "valorTotal": 2277378.99,
     "ultimaCompra": "2025-12-10"
   },
   {
-    "cliente": "Planejados Correia Eireli",
+    "cliente": "Camila Rocha",
     "ramo": "Revenda",
     "numeroCompras": 2018,
     "valorTotal": 2256658.4,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Comercial Pereira S.A.",
+    "cliente": "Eduardo Castro",
     "ramo": "Marcenaria",
     "numeroCompras": 491,
     "valorTotal": 2226625.87,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Planejados Bela Vista Eireli",
+    "cliente": "Larissa Oliveira",
     "ramo": "Marcenaria",
     "numeroCompras": 345,
     "valorTotal": 2156369.89,
     "ultimaCompra": "2026-06-23"
   },
   {
-    "cliente": "Carpintaria Atlântico Ltda",
+    "cliente": "Rafael Ribeiro",
     "ramo": "Marcenaria",
     "numeroCompras": 1441,
     "valorTotal": 2025848.33,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Transportes Ribeiro ME",
+    "cliente": "Beatriz Moreira",
     "ramo": "Marcenaria",
     "numeroCompras": 578,
     "valorTotal": 2018187.95,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Comercial Pereira ME",
+    "cliente": "Thiago Monteiro",
     "ramo": "Industria",
     "numeroCompras": 1280,
     "valorTotal": 1921228.95,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Ipê Móveis Planejados Ltda",
+    "cliente": "Mariana Pereira",
     "ramo": "Revenda",
     "numeroCompras": 1680,
     "valorTotal": 1860307.61,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Decorações Brito ME",
+    "cliente": "Diego Martins",
     "ramo": "Marcenaria",
     "numeroCompras": 2610,
     "valorTotal": 1738074.93,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Carpintaria Vale Verde Eireli",
+    "cliente": "Gabriela Correia",
     "ramo": "Industria",
     "numeroCompras": 1762,
     "valorTotal": 1644872.77,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Marcenaria Ideal ME",
+    "cliente": "Vinícius Barros",
     "ramo": "Marcenaria",
     "numeroCompras": 2378,
     "valorTotal": 1637423.7,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Vidraçaria Almeida Eireli",
+    "cliente": "Carolina Carvalho",
     "ramo": "Marcenaria",
     "numeroCompras": 2951,
     "valorTotal": 1596269.79,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Primavera Indústria e Comércio Ltda",
+    "cliente": "Leandro Dias",
     "ramo": "Marcenaria",
     "numeroCompras": 1438,
     "valorTotal": 1504177.58,
     "ultimaCompra": "2026-06-23"
   },
   {
-    "cliente": "Santa Clara Materiais de Construção Eireli",
+    "cliente": "Renata Nunes",
     "ramo": "Marcenaria",
     "numeroCompras": 769,
     "valorTotal": 1463199.5,
     "ultimaCompra": "2026-06-19"
   },
   {
-    "cliente": "Transportes Horizonte S.A.",
+    "cliente": "André Almeida",
     "ramo": "Marcenaria",
     "numeroCompras": 298,
     "valorTotal": 1453142.1,
     "ultimaCompra": "2026-04-01"
   },
   {
-    "cliente": "Móveis Ápice Eireli",
+    "cliente": "Débora Gomes",
     "ramo": "Marcenaria",
     "numeroCompras": 131,
     "valorTotal": 1451997.49,
     "ultimaCompra": "2026-06-11"
   },
   {
-    "cliente": "Indústria de Móveis Pinheiro Eireli",
+    "cliente": "Marcos Nascimento",
     "ramo": "Marcenaria",
     "numeroCompras": 2151,
     "valorTotal": 1425794.28,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Serra Azul Materiais de Construção ME",
+    "cliente": "Letícia Costa",
     "ramo": "Marcenaria",
     "numeroCompras": 44,
     "valorTotal": 1410502.18,
     "ultimaCompra": "2026-05-22"
   },
   {
-    "cliente": "Planejados Martins Eireli",
+    "cliente": "Paulo Lima",
     "ramo": "Revenda",
     "numeroCompras": 575,
     "valorTotal": 1379889.29,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Ápice Materiais de Construção Ltda",
+    "cliente": "Vanessa Teixeira",
     "ramo": "Industria",
     "numeroCompras": 46,
     "valorTotal": 1366176.89,
     "ultimaCompra": "2026-05-28"
   },
   {
-    "cliente": "Madeireira Barbosa S.A.",
+    "cliente": "Ricardo Pinto",
     "ramo": "Marcenaria",
     "numeroCompras": 755,
     "valorTotal": 1324571.86,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Pinheiro Indústria e Comércio Ltda",
+    "cliente": "Aline Santos",
     "ramo": "Industria",
     "numeroCompras": 806,
     "valorTotal": 1320024.73,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Mariana Freitas Vasconcelos",
+    "cliente": "Fábio Araújo",
     "ramo": "Industria",
     "numeroCompras": 677,
     "valorTotal": 1273613.33,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Esquadrias Sul Brasil Eireli",
+    "cliente": "Priscila Cardoso",
     "ramo": "Revenda",
     "numeroCompras": 172,
     "valorTotal": 1231341.6,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Sol Nascente Comércio de Móveis Ltda",
+    "cliente": "Daniel Freitas",
     "ramo": "Marcenaria",
     "numeroCompras": 179,
     "valorTotal": 1206930.08,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Vidraçaria Vieira Ltda",
+    "cliente": "Tatiane Souza",
     "ramo": "Revenda",
     "numeroCompras": 636,
     "valorTotal": 1165982.19,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Nova Era Materiais de Construção ME",
+    "cliente": "Gustavo Rocha",
     "ramo": "Marcenaria",
     "numeroCompras": 1153,
     "valorTotal": 1151624.5,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Planejados Rocha Eireli",
+    "cliente": "Simone Castro",
     "ramo": "Marcenaria",
     "numeroCompras": 1221,
     "valorTotal": 1149079.58,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Mirante Materiais de Construção Eireli",
+    "cliente": "Sérgio Oliveira",
     "ramo": "Marcenaria",
     "numeroCompras": 240,
     "valorTotal": 1149040.02,
     "ultimaCompra": "2025-10-30"
   },
   {
-    "cliente": "Carpintaria Martins Ltda",
+    "cliente": "Cristina Ribeiro",
     "ramo": "Marcenaria",
     "numeroCompras": 296,
     "valorTotal": 1134416.89,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Serralheria Farias S.A.",
+    "cliente": "Henrique Moreira",
     "ramo": "Marcenaria",
     "numeroCompras": 940,
     "valorTotal": 1125825.89,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "União Móveis Planejados ME",
+    "cliente": "Luciana Monteiro",
     "ramo": "Marcenaria",
     "numeroCompras": 1266,
     "valorTotal": 1117462.71,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Madeireira Andrade Ltda",
+    "cliente": "Carlos Pereira",
     "ramo": "Marcenaria",
     "numeroCompras": 806,
     "valorTotal": 1115610.85,
     "ultimaCompra": "2026-06-23"
   },
   {
-    "cliente": "Rio Claro Comércio de Móveis S.A.",
+    "cliente": "Marcelo Martins",
     "ramo": "Revenda",
     "numeroCompras": 1148,
     "valorTotal": 1097195.69,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Ideal Materiais de Construção ME",
+    "cliente": "Ana Correia",
     "ramo": "Marcenaria",
     "numeroCompras": 1396,
     "valorTotal": 1095453.58,
     "ultimaCompra": "2026-06-23"
   },
   {
-    "cliente": "Transportes Cavalcanti Ltda",
+    "cliente": "Fernanda Barros",
     "ramo": "Marcenaria",
     "numeroCompras": 865,
     "valorTotal": 1079338.33,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Mirante Comércio de Móveis Ltda",
+    "cliente": "Rodrigo Carvalho",
     "ramo": "Marcenaria",
     "numeroCompras": 2218,
     "valorTotal": 1072644.83,
     "ultimaCompra": "2026-06-25"
   },
   {
-    "cliente": "Indústria de Móveis Santa Clara Ltda",
+    "cliente": "Juliana Dias",
     "ramo": "Marcenaria",
     "numeroCompras": 629,
     "valorTotal": 1062583.88,
     "ultimaCompra": "2026-06-23"
   },
   {
-    "cliente": "Decorações Rezende Ltda",
+    "cliente": "Bruno Nunes",
     "ramo": "Marcenaria",
     "numeroCompras": 364,
     "valorTotal": 1055731.36,
     "ultimaCompra": "2026-06-17"
   },
   {
-    "cliente": "Construtora Almeida Eireli",
+    "cliente": "Patrícia Almeida",
     "ramo": "Revenda",
     "numeroCompras": 1297,
     "valorTotal": 1053712.09,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Transportes Pereira S.A.",
+    "cliente": "Felipe Gomes",
     "ramo": "Marcenaria",
     "numeroCompras": 970,
     "valorTotal": 1038742.08,
     "ultimaCompra": "2026-06-24"
   },
   {
-    "cliente": "Móveis Almeida Eireli",
+    "cliente": "Camila Nascimento",
     "ramo": "Marcenaria",
     "numeroCompras": 699,
     "valorTotal": 1036895.7,

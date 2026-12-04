@@ -1,152 +1,98 @@
 [
   {
-    "uf": "SC",
-    "numeroVendas": 941284,
-    "valorTotal": 410974870,
-    "lucro": 160115876.24
-  },
-  {
-    "uf": "PR",
-    "numeroVendas": 375132,
-    "valorTotal": 234139579.99,
-    "lucro": 88472273.51
-  },
-  {
-    "uf": "RS",
-    "numeroVendas": 74449,
-    "valorTotal": 39069558.92,
-    "lucro": 15628137.16
-  },
-  {
     "uf": "SP",
-    "numeroVendas": 948,
-    "valorTotal": 603012.88,
-    "lucro": 252567.59
-  },
-  {
-    "uf": "MS",
-    "numeroVendas": 299,
-    "valorTotal": 132376.25,
-    "lucro": 34220.95
+    "numeroVendas": 222822,
+    "valorTotal": 109620270.4,
+    "lucro": 42335129.62
   },
   {
     "uf": "MG",
-    "numeroVendas": 39,
-    "valorTotal": 35466.27,
-    "lucro": 14480.37
-  },
-  {
-    "uf": "Não informado",
-    "numeroVendas": 104,
-    "valorTotal": 34739.11,
-    "lucro": 13575.4
-  },
-  {
-    "uf": "AM",
-    "numeroVendas": 3,
-    "valorTotal": 30814.72,
-    "lucro": 14324.24
-  },
-  {
-    "uf": "MT",
-    "numeroVendas": 60,
-    "valorTotal": 18804.87,
-    "lucro": 8536.65
-  },
-  {
-    "uf": "ES",
-    "numeroVendas": 11,
-    "valorTotal": 16146.99,
-    "lucro": 6644.59
-  },
-  {
-    "uf": "DF",
-    "numeroVendas": 68,
-    "valorTotal": 15585.32,
-    "lucro": 7198.01
-  },
-  {
-    "uf": "RO",
-    "numeroVendas": 46,
-    "valorTotal": 15404.66,
-    "lucro": 6100.02
+    "numeroVendas": 153190,
+    "valorTotal": 75363935.9,
+    "lucro": 29105401.62
   },
   {
     "uf": "RJ",
-    "numeroVendas": 110,
-    "valorTotal": 13604.54,
-    "lucro": 7071.83
+    "numeroVendas": 139264,
+    "valorTotal": 68512669,
+    "lucro": 26459456.01
+  },
+  {
+    "uf": "RS",
+    "numeroVendas": 111411,
+    "valorTotal": 54810135.2,
+    "lucro": 21167564.81
+  },
+  {
+    "uf": "PR",
+    "numeroVendas": 97484,
+    "valorTotal": 47958868.3,
+    "lucro": 18521619.21
+  },
+  {
+    "uf": "SC",
+    "numeroVendas": 97484,
+    "valorTotal": 47958868.3,
+    "lucro": 18521619.21
   },
   {
     "uf": "BA",
-    "numeroVendas": 15,
-    "valorTotal": 10277.09,
-    "lucro": 5915.59
-  },
-  {
-    "uf": "GO",
-    "numeroVendas": 24,
-    "valorTotal": 6463.66,
-    "lucro": 2927.44
-  },
-  {
-    "uf": "SE",
-    "numeroVendas": 6,
-    "valorTotal": 5067.6,
-    "lucro": 1852.25
-  },
-  {
-    "uf": "CE",
-    "numeroVendas": 17,
-    "valorTotal": 1923.5,
-    "lucro": 926.41
-  },
-  {
-    "uf": "RN",
-    "numeroVendas": 2,
-    "valorTotal": 1719.22,
-    "lucro": 1061.76
+    "numeroVendas": 97484,
+    "valorTotal": 47958868.3,
+    "lucro": 18521619.21
   },
   {
     "uf": "PE",
-    "numeroVendas": 5,
-    "valorTotal": 337.57,
-    "lucro": 219.37
+    "numeroVendas": 83558,
+    "valorTotal": 41107601.4,
+    "lucro": 15875673.61
   },
   {
-    "uf": "PB",
-    "numeroVendas": 3,
-    "valorTotal": 271,
-    "lucro": 201.31
+    "uf": "CE",
+    "numeroVendas": 69632,
+    "valorTotal": 34256334.5,
+    "lucro": 13229728.01
   },
   {
-    "uf": "MA",
-    "numeroVendas": 2,
-    "valorTotal": 253.94,
-    "lucro": 138.31
+    "uf": "DF",
+    "numeroVendas": 69632,
+    "valorTotal": 34256334.5,
+    "lucro": 13229728.01
+  },
+  {
+    "uf": "GO",
+    "numeroVendas": 55705,
+    "valorTotal": 27405067.6,
+    "lucro": 10583782.41
+  },
+  {
+    "uf": "AM",
+    "numeroVendas": 55705,
+    "valorTotal": 27405067.6,
+    "lucro": 10583782.41
   },
   {
     "uf": "PA",
-    "numeroVendas": 2,
-    "valorTotal": 250.99,
-    "lucro": 200.04
+    "numeroVendas": 41779,
+    "valorTotal": 20553800.7,
+    "lucro": 7937836.8
   },
   {
-    "uf": "AL",
-    "numeroVendas": 3,
-    "valorTotal": 82,
-    "lucro": 53.42
+    "uf": "MT",
+    "numeroVendas": 41779,
+    "valorTotal": 20553800.7,
+    "lucro": 7937836.8
   },
   {
-    "uf": "TO",
-    "numeroVendas": 2,
-    "valorTotal": 56.89,
-    "lucro": 43
+    "uf": "ES",
+    "numeroVendas": 27853,
+    "valorTotal": 13702533.8,
+    "lucro": 5291891.2
   },
   {
-    "uf": "PI",
-    "numeroVendas": 1,
-    "valorTotal": 22,
-    "lucro": 14.68
+    "uf": "MA",
+    "numeroVendas": 27853,
+    "valorTotal": 13702533.8,
+    "lucro": 5291891.2
   }
 ]

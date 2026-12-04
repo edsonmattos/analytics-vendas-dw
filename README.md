@@ -1,6 +1,6 @@
-# Flow Analytics — Plataforma de Analytics de Vendas
+# Analytics de Vendas
 
-Trabalho final da disciplina de Integração Contínua. Uma SPA de analytics de vendas construída sobre um Data Warehouse real em **esquema estrela**, com pipeline completo de CI/CD: qualidade, testes, segurança, build, deploy e monitoramento automatizados.
+Trabalho final da disciplina de Integração Contínua. Uma SPA de analytics de vendas construída sobre dados pré-processados de um banco relacional, com pipeline completo de CI/CD: qualidade, testes, segurança, build, deploy e monitoramento automatizados.
 
 > ⚠️ Os dados exibidos são uma cópia **anonimizada** de uma base de testes (nomes, e-mails e documentos são fictícios, gerados com o domínio `@example.com`). Nenhum dado real de cliente é exposto nesta aplicação.
 
@@ -12,7 +12,7 @@ O verdadeiro "produto" entregue é o **processo**: Git com branches e Pull Reque
 
 ## 2. Serviço proposto
 
-**Flow Analytics** é uma plataforma de analytics de vendas: a SPA consome um conjunto de agregações extraídas de um DW em esquema estrela (fato de vendas + dimensões de produto, cliente, vendedor, loja e região) e apresenta:
+É uma plataforma de analytics de vendas: a SPA consome um conjunto de agregações pré-calculadas (vendas, produtos, clientes, vendedores, lojas e regiões) e apresenta:
 
 - KPIs gerais de negócio (faturamento, lucro, ticket médio, clientes, produtos, lojas, vendedores);
 - evolução mensal de faturamento;
@@ -48,7 +48,7 @@ Toda a navegação acontece client-side (SPA com `react-router-dom`, `HashRouter
 ## 5. Arquitetura da aplicação
 
 ```
-MySQL local (DW em esquema estrela)
+Banco de dados relacional (local)
         │  npm run etl  (mysql2 + queries de agregação)
         ▼
 src/data/*.json  (agregações estáticas, committadas no repositório)
@@ -57,14 +57,9 @@ src/data/*.json  (agregações estáticas, committadas no repositório)
 SPA React/Vite  →  build (dist/)  →  GitHub Pages
 ```
 
-A SPA **nunca** acessa o MySQL em tempo de execução. Um script de ETL (`etl/export.ts`) roda localmente, conecta no banco, executa as agregações do esquema estrela e grava o resultado como JSON estático em `src/data/`. Esses arquivos são importados diretamente pelo código React (`src/lib/data.ts`) e embutidos no bundle de produção — por isso o deploy final não depende de nenhum banco de dados online.
+A SPA **nunca** acessa o banco de dados em tempo de execução. Um script de ETL (`etl/export.ts`) roda localmente, conecta no banco, executa as agregações de negócio e grava o resultado como JSON estático em `src/data/`. Esses arquivos são importados diretamente pelo código React (`src/lib/data.ts`) e embutidos no bundle de produção — por isso o deploy final não depende de nenhum banco de dados online.
 
-### Esquema estrela de origem
-
-- **Fato:** `FT_VENDAS` (quantidade, valor, desconto, custo, lucro por venda)
-- **Dimensões:** `DM_PRODUTO`, `DM_PESSOA` (cliente), `DM_VENDEDOR`, `DM_EMPRESA` (loja), `DM_ENDERECO` (geografia do cliente)
-
-O banco de origem (`intcon_basedemo`) é uma cópia local, restrita às tabelas acima, de uma base de testes já anonimizada.
+Os dados de origem são uma cópia local de uma base de testes já anonimizada, usada apenas para gerar os arquivos estáticos consumidos pela SPA.
 
 ## 6. Estratégia de branches e versionamento
 
@@ -149,7 +144,7 @@ Os dados do dashboard (`src/data/*.json`) já estão **embutidos no bundle** —
 
 Deploy automatizado para **GitHub Pages**, executado pelo job `deploy` do [`ci.yml`](.github/workflows/ci.yml) a cada push em `main`.
 
-URL pública: `https://<SEU-USUARIO>.github.io/<SEU-REPOSITORIO>/`
+URL pública: `https://edsonmattos.github.io/analytics-vendas-dw/`
 
 > Antes do primeiro deploy, habilite GitHub Pages em **Settings → Pages → Source: GitHub Actions**.
 
@@ -175,8 +170,8 @@ Essa separação é intencional: o pipeline de **CI/CD** valida se uma *nova ver
 - [`docker.yml`](.github/workflows/docker.yml): builda a imagem, roda um *smoke test* (`curl` no container) e publica em `ghcr.io/<repositório>` a cada push em `main`.
 
 ```bash
-docker build -t flow-analytics .
-docker run -p 8080:80 flow-analytics
+docker build -t analytics-vendas .
+docker run -p 8080:80 analytics-vendas
 # http://localhost:8080
 ```
 
@@ -198,7 +193,7 @@ npm run dev        # http://localhost:5173
 
 ### Regenerar os dados do dashboard (opcional)
 
-Requer um MySQL local com o schema `intcon_basedemo` (cópia anonimizada e reduzida do DW de origem, restrita às tabelas `FT_VENDAS`, `DM_PRODUTO`, `DM_PESSOA`, `DM_VENDEDOR`, `DM_EMPRESA`, `DM_ENDERECO`).
+Requer um MySQL local com uma cópia anonimizada e reduzida da base de origem (tabelas de vendas, produtos, clientes, vendedores, lojas e endereços).
 
 ```bash
 cp .env.example .env   # preencha as credenciais do seu MySQL local

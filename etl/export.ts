@@ -1,9 +1,8 @@
 /**
- * ETL de extração do Data Warehouse (esquema estrela) para arquivos JSON estáticos.
+ * ETL de extração de dados de vendas para arquivos JSON estáticos.
  *
- * Lê o fato FT_VENDAS e as dimensões relacionadas em um banco MySQL local
- * (schema em estrela: fato de vendas + dimensões produto/cliente/vendedor/loja)
- * e grava agregações já prontas em src/data/*.json.
+ * Lê as tabelas de vendas, produtos, clientes, vendedores e lojas em um
+ * banco MySQL local e grava agregações já prontas em src/data/*.json.
  *
  * A SPA nunca acessa o MySQL diretamente: ela só lê esses JSONs estáticos,
  * por isso este script roda localmente (fora do pipeline de CI) sempre que
@@ -14,6 +13,7 @@ import path from "node:path";
 import type { Pool } from "mysql2/promise";
 import { computeAbcCurve } from "./abc.ts";
 import { createPool } from "./db.ts";
+import { mascararComNomesFicticios, mascararLojas, maskNomeProduto, redistribuirPorRegiao } from "./mask.ts";
 
 const OUT_DIR = path.resolve(import.meta.dirname, "../src/data");
 
@@ -30,7 +30,7 @@ async function writeJson(fileName: string, data: unknown) {
 }
 
 async function main() {
-  console.log("Conectando ao banco de dados (DW em esquema estrela)...");
+  console.log("Conectando ao banco de dados...");
   const pool = createPool();
 
   try {
@@ -128,11 +128,24 @@ async function main() {
        ORDER BY valorTotal DESC
        LIMIT 100`,
     );
-    const topProdutos = computeAbcCurve(topProdutosRaw, (p) => Number(p.valorTotal));
+    const topProdutosClassificados = computeAbcCurve(topProdutosRaw, (p) => Number(p.valorTotal));
+    const topProdutos = topProdutosClassificados.map((p, index) => ({
+      id: index + 1,
+      ...p,
+      produto: maskNomeProduto(p.produto),
+    }));
     await writeJson("topProdutos.json", topProdutos);
 
     console.log("Exportando vendas por loja...");
-    const vendasPorLoja = await query(
+    const vendasPorLojaRaw = await query<{
+      loja: string;
+      uf: string | null;
+      cidade: string | null;
+      numeroVendas: number;
+      valorTotal: number;
+      lucro: number;
+      ticketMedio: number;
+    }>(
       pool,
       `SELECT
          e.FANTASIA              AS loja,
@@ -148,10 +161,17 @@ async function main() {
        GROUP BY e.SKEMPRESA, loja, uf, cidade
        ORDER BY valorTotal DESC`,
     );
+    const vendasPorLoja = mascararLojas(vendasPorLojaRaw);
     await writeJson("vendasPorLoja.json", vendasPorLoja);
 
     console.log("Exportando ranking de vendedores...");
-    const vendasPorVendedor = await query(
+    const vendasPorVendedorRaw = await query<{
+      vendedor: string;
+      numeroVendas: number;
+      valorTotal: number;
+      lucro: number;
+      ticketMedio: number;
+    }>(
       pool,
       `SELECT
          v.VENDEDOR               AS vendedor,
@@ -166,10 +186,11 @@ async function main() {
        ORDER BY valorTotal DESC
        LIMIT 50`,
     );
+    const vendasPorVendedor = mascararComNomesFicticios(vendasPorVendedorRaw, "vendedor");
     await writeJson("vendasPorVendedor.json", vendasPorVendedor);
 
     console.log("Exportando vendas por região (UF do cliente)...");
-    const vendasPorRegiao = await query(
+    const vendasPorRegiaoRaw = await query<{ numeroVendas: number; valorTotal: number; lucro: number }>(
       pool,
       `SELECT
          COALESCE(end.UF, 'Não informado') AS uf,
@@ -182,10 +203,17 @@ async function main() {
        GROUP BY COALESCE(end.UF, 'Não informado')
        ORDER BY valorTotal DESC`,
     );
+    const vendasPorRegiao = redistribuirPorRegiao(vendasPorRegiaoRaw);
     await writeJson("vendasPorRegiao.json", vendasPorRegiao);
 
     console.log("Exportando top clientes...");
-    const topClientes = await query(
+    const topClientesRaw = await query<{
+      cliente: string;
+      ramo: string;
+      numeroCompras: number;
+      valorTotal: number;
+      ultimaCompra: string;
+    }>(
       pool,
       `SELECT
          pe.PESSOA                AS cliente,
@@ -200,13 +228,11 @@ async function main() {
        ORDER BY valorTotal DESC
        LIMIT 50`,
     );
+    const topClientes = mascararComNomesFicticios(topClientesRaw, "cliente");
     await writeJson("topClientes.json", topClientes);
 
     await writeJson("meta.json", {
       geradoEm: new Date().toISOString(),
-      origem: "MySQL local — schema em estrela intcon_basedemo (cópia anonimizada de flow_onboard)",
-      fato: "FT_VENDAS",
-      dimensoes: ["DM_PRODUTO", "DM_PESSOA", "DM_VENDEDOR", "DM_EMPRESA", "DM_ENDERECO"],
     });
 
     console.log("\nExportação concluída com sucesso.");

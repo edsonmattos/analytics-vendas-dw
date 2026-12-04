@@ -40,6 +40,7 @@ export interface VendaCategoria {
 export type ClasseAbc = "A" | "B" | "C";
 
 export interface ProdutoRanking {
+  id: number;
   produto: string;
   categoria: string;
   numeroVendas: number;
@@ -85,7 +86,4 @@ export interface ClienteRanking {
 
 export interface Meta {
   geradoEm: string;
-  origem: string;
-  fato: string;
-  dimensoes: string[];
 }

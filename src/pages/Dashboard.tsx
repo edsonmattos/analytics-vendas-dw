@@ -60,7 +60,7 @@ export function Dashboard() {
           </ResponsiveContainer>
         </SectionCard>
 
-        <SectionCard title="Faturamento por categoria" hint="Departamento do produto (DM_PRODUTO)">
+        <SectionCard title="Faturamento por categoria" hint="Departamento do produto">
           <ResponsiveContainer width="100%" height={280}>
             <BarChart data={vendasPorCategoria} layout="vertical" margin={{ left: 24 }}>
               <CartesianGrid stroke="#232d41" horizontal={false} />
