@@ -20,7 +20,7 @@ jobs:
     name: Build e publicação da imagem
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Build da imagem Docker
         run: docker build -t app:ci .
