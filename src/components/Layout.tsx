@@ -1,5 +1,6 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import { meta } from "../lib/data";
+import { sair } from "../lib/auth";
 
 const links = [
   { to: "/", label: "Visão geral" },
@@ -9,6 +10,13 @@ const links = [
 ];
 
 export function Layout() {
+  const navigate = useNavigate();
+
+  function handleSair() {
+    sair();
+    navigate("/login", { replace: true });
+  }
+
   return (
     <div className="app-shell">
       <aside className="sidebar">
@@ -29,6 +37,10 @@ export function Layout() {
         </nav>
         <div className="sidebar-footer">
           Dados atualizados em {new Date(meta.geradoEm).toLocaleDateString("pt-BR")}
+          <br />
+          <button type="button" className="logout-button" onClick={handleSair}>
+            Sair
+          </button>
         </div>
       </aside>
       <main className="main-content">

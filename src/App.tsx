@@ -1,6 +1,8 @@
 import { Suspense, lazy } from "react";
 import { HashRouter, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
+import { RequireAuth } from "./components/RequireAuth";
+import { Login } from "./pages/Login";
 
 const Dashboard = lazy(() => import("./pages/Dashboard").then((m) => ({ default: m.Dashboard })));
 const Produtos = lazy(() => import("./pages/Produtos").then((m) => ({ default: m.Produtos })));
@@ -12,11 +14,14 @@ export default function App() {
     <HashRouter>
       <Suspense fallback={null}>
         <Routes>
-          <Route element={<Layout />}>
-            <Route index element={<Dashboard />} />
-            <Route path="produtos" element={<Produtos />} />
-            <Route path="vendas" element={<Vendas />} />
-            <Route path="clientes" element={<Clientes />} />
+          <Route path="login" element={<Login />} />
+          <Route element={<RequireAuth />}>
+            <Route element={<Layout />}>
+              <Route index element={<Dashboard />} />
+              <Route path="produtos" element={<Produtos />} />
+              <Route path="vendas" element={<Vendas />} />
+              <Route path="clientes" element={<Clientes />} />
+            </Route>
           </Route>
         </Routes>
       </Suspense>
