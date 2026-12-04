@@ -1,0 +1,3026 @@
+[
+  {
+    "data": "2024-11-04",
+    "numeroVendas": 3589,
+    "valorTotal": 1519908.36,
+    "quantidade": 93456.57,
+    "lucro": 607428.14
+  },
+  {
+    "data": "2024-11-05",
+    "numeroVendas": 4004,
+    "valorTotal": 1871570.1,
+    "quantidade": 98671,
+    "lucro": 758437.64
+  },
+  {
+    "data": "2024-11-06",
+    "numeroVendas": 3264,
+    "valorTotal": 1324324.78,
+    "quantidade": 86637,
+    "lucro": 596462.27
+  },
+  {
+    "data": "2024-11-07",
+    "numeroVendas": 3257,
+    "valorTotal": 1461372.35,
+    "quantidade": 100988.5,
+    "lucro": 586968.68
+  },
+  {
+    "data": "2024-11-08",
+    "numeroVendas": 3503,
+    "valorTotal": 1456189.93,
+    "quantidade": 87200.35,
+    "lucro": 596378.19
+  },
+  {
+    "data": "2024-11-11",
+    "numeroVendas": 3708,
+    "valorTotal": 1561316.02,
+    "quantidade": 90543.11,
+    "lucro": 642473.52
+  },
+  {
+    "data": "2024-11-12",
+    "numeroVendas": 4183,
+    "valorTotal": 1989114.58,
+    "quantidade": 100920.7,
+    "lucro": 784483.3
+  },
+  {
+    "data": "2024-11-13",
+    "numeroVendas": 3801,
+    "valorTotal": 1694683.17,
+    "quantidade": 105154.08,
+    "lucro": 692100.07
+  },
+  {
+    "data": "2024-11-14",
+    "numeroVendas": 3404,
+    "valorTotal": 1479639.18,
+    "quantidade": 75635.7,
+    "lucro": 613473.28
+  },
+  {
+    "data": "2024-11-18",
+    "numeroVendas": 4621,
+    "valorTotal": 1841874.16,
+    "quantidade": 115021,
+    "lucro": 791260.74
+  },
+  {
+    "data": "2024-11-19",
+    "numeroVendas": 4154,
+    "valorTotal": 1760017.35,
+    "quantidade": 109372,
+    "lucro": 722964.65
+  },
+  {
+    "data": "2024-11-21",
+    "numeroVendas": 4660,
+    "valorTotal": 1971376.73,
+    "quantidade": 106258.6,
+    "lucro": 815326.93
+  },
+  {
+    "data": "2024-11-22",
+    "numeroVendas": 3608,
+    "valorTotal": 1531000.58,
+    "quantidade": 82315,
+    "lucro": 625331.43
+  },
+  {
+    "data": "2024-11-23",
+    "numeroVendas": 1,
+    "valorTotal": 6760,
+    "quantidade": 20,
+    "lucro": 2438.9
+  },
+  {
+    "data": "2024-11-25",
+    "numeroVendas": 3767,
+    "valorTotal": 1695660.08,
+    "quantidade": 99033.42,
+    "lucro": 696790.08
+  },
+  {
+    "data": "2024-11-26",
+    "numeroVendas": 3910,
+    "valorTotal": 2023074.79,
+    "quantidade": 99549.8,
+    "lucro": 798051.35
+  },
+  {
+    "data": "2024-11-27",
+    "numeroVendas": 3672,
+    "valorTotal": 1901415.09,
+    "quantidade": 111770.5,
+    "lucro": 732568.23
+  },
+  {
+    "data": "2024-11-28",
+    "numeroVendas": 3445,
+    "valorTotal": 1500298.36,
+    "quantidade": 85535.57,
+    "lucro": 566987.25
+  },
+  {
+    "data": "2024-11-29",
+    "numeroVendas": 3533,
+    "valorTotal": 2046743.82,
+    "quantidade": 91368,
+    "lucro": 683186.13
+  },
+  {
+    "data": "2024-12-02",
+    "numeroVendas": 3976,
+    "valorTotal": 1902484.14,
+    "quantidade": 99022.65,
+    "lucro": 722249.28
+  },
+  {
+    "data": "2024-12-03",
+    "numeroVendas": 3846,
+    "valorTotal": 1829229.75,
+    "quantidade": 98010.67,
+    "lucro": 715630.87
+  },
+  {
+    "data": "2024-12-04",
+    "numeroVendas": 3751,
+    "valorTotal": 1621880.12,
+    "quantidade": 96172.65,
+    "lucro": 630943.57
+  },
+  {
+    "data": "2024-12-05",
+    "numeroVendas": 3415,
+    "valorTotal": 1321806.23,
+    "quantidade": 79838,
+    "lucro": 546564.49
+  },
+  {
+    "data": "2024-12-06",
+    "numeroVendas": 3385,
+    "valorTotal": 1438442.39,
+    "quantidade": 76637.72,
+    "lucro": 574406.3
+  },
+  {
+    "data": "2024-12-09",
+    "numeroVendas": 4061,
+    "valorTotal": 1660868.99,
+    "quantidade": 84646,
+    "lucro": 681435.35
+  },
+  {
+    "data": "2024-12-10",
+    "numeroVendas": 3744,
+    "valorTotal": 1894141.69,
+    "quantidade": 81688.7,
+    "lucro": 740362.94
+  },
+  {
+    "data": "2024-12-11",
+    "numeroVendas": 3530,
+    "valorTotal": 1308960.23,
+    "quantidade": 84801.45,
+    "lucro": 528448.77
+  },
+  {
+    "data": "2024-12-12",
+    "numeroVendas": 3753,
+    "valorTotal": 1563917.8,
+    "quantidade": 93391.5,
+    "lucro": 617714.64
+  },
+  {
+    "data": "2024-12-13",
+    "numeroVendas": 3279,
+    "valorTotal": 1630072.66,
+    "quantidade": 72642.26,
+    "lucro": 621524.96
+  },
+  {
+    "data": "2024-12-16",
+    "numeroVendas": 4202,
+    "valorTotal": 1944176.66,
+    "quantidade": 85565,
+    "lucro": 777757.09
+  },
+  {
+    "data": "2024-12-17",
+    "numeroVendas": 3760,
+    "valorTotal": 1417204.64,
+    "quantidade": 78337.86,
+    "lucro": 561657.44
+  },
+  {
+    "data": "2024-12-18",
+    "numeroVendas": 3128,
+    "valorTotal": 1136610.7,
+    "quantidade": 61654,
+    "lucro": 479095.28
+  },
+  {
+    "data": "2024-12-19",
+    "numeroVendas": 8,
+    "valorTotal": 3077.06,
+    "quantidade": 366,
+    "lucro": 1216.14
+  },
+  {
+    "data": "2024-12-20",
+    "numeroVendas": 2,
+    "valorTotal": 137,
+    "quantidade": 10,
+    "lucro": 65.65
+  },
+  {
+    "data": "2025-01-06",
+    "numeroVendas": 3261,
+    "valorTotal": 1608799.97,
+    "quantidade": 83469,
+    "lucro": 644819.12
+  },
+  {
+    "data": "2025-01-07",
+    "numeroVendas": 2831,
+    "valorTotal": 1437668.74,
+    "quantidade": 65328,
+    "lucro": 580126.63
+  },
+  {
+    "data": "2025-01-08",
+    "numeroVendas": 2747,
+    "valorTotal": 1369277.71,
+    "quantidade": 83183.5,
+    "lucro": 543521.43
+  },
+  {
+    "data": "2025-01-09",
+    "numeroVendas": 2724,
+    "valorTotal": 1449046.71,
+    "quantidade": 64334.7,
+    "lucro": 562837.57
+  },
+  {
+    "data": "2025-01-10",
+    "numeroVendas": 2529,
+    "valorTotal": 1373975.61,
+    "quantidade": 68321.75,
+    "lucro": 529734.93
+  },
+  {
+    "data": "2025-01-13",
+    "numeroVendas": 3431,
+    "valorTotal": 1678668.19,
+    "quantidade": 78216,
+    "lucro": 697882.73
+  },
+  {
+    "data": "2025-01-14",
+    "numeroVendas": 3092,
+    "valorTotal": 1471549.57,
+    "quantidade": 72789.8,
+    "lucro": 590732.95
+  },
+  {
+    "data": "2025-01-15",
+    "numeroVendas": 3008,
+    "valorTotal": 1476299.47,
+    "quantidade": 89308,
+    "lucro": 605860.16
+  },
+  {
+    "data": "2025-01-16",
+    "numeroVendas": 2484,
+    "valorTotal": 1515326.58,
+    "quantidade": 72242.5,
+    "lucro": 571173.57
+  },
+  {
+    "data": "2025-01-17",
+    "numeroVendas": 2669,
+    "valorTotal": 1216598.15,
+    "quantidade": 80877.5,
+    "lucro": 485924.42
+  },
+  {
+    "data": "2025-01-20",
+    "numeroVendas": 3566,
+    "valorTotal": 1585302.31,
+    "quantidade": 102769.7,
+    "lucro": 658216.5
+  },
+  {
+    "data": "2025-01-21",
+    "numeroVendas": 3392,
+    "valorTotal": 1637283.11,
+    "quantidade": 92054.1,
+    "lucro": 655681.14
+  },
+  {
+    "data": "2025-01-22",
+    "numeroVendas": 3161,
+    "valorTotal": 1444650.16,
+    "quantidade": 82251.5,
+    "lucro": 581189.46
+  },
+  {
+    "data": "2025-01-23",
+    "numeroVendas": 2957,
+    "valorTotal": 1676081.07,
+    "quantidade": 100022.78,
+    "lucro": 691911.64
+  },
+  {
+    "data": "2025-01-24",
+    "numeroVendas": 2994,
+    "valorTotal": 1582077.18,
+    "quantidade": 72494,
+    "lucro": 600149.99
+  },
+  {
+    "data": "2025-01-27",
+    "numeroVendas": 3486,
+    "valorTotal": 1772815.66,
+    "quantidade": 74972.1,
+    "lucro": 747007.39
+  },
+  {
+    "data": "2025-01-28",
+    "numeroVendas": 3419,
+    "valorTotal": 1622246.89,
+    "quantidade": 104628.98,
+    "lucro": 679411.78
+  },
+  {
+    "data": "2025-01-29",
+    "numeroVendas": 2911,
+    "valorTotal": 1346007.91,
+    "quantidade": 84386.7,
+    "lucro": 551749.83
+  },
+  {
+    "data": "2025-01-30",
+    "numeroVendas": 3115,
+    "valorTotal": 1502935.11,
+    "quantidade": 96439.33,
+    "lucro": 604448.23
+  },
+  {
+    "data": "2025-01-31",
+    "numeroVendas": 3195,
+    "valorTotal": 1920214.71,
+    "quantidade": 100859.5,
+    "lucro": 711389.5
+  },
+  {
+    "data": "2025-02-03",
+    "numeroVendas": 3587,
+    "valorTotal": 1654980.71,
+    "quantidade": 98161,
+    "lucro": 655480.55
+  },
+  {
+    "data": "2025-02-04",
+    "numeroVendas": 3522,
+    "valorTotal": 1699651.53,
+    "quantidade": 103458.75,
+    "lucro": 673805.85
+  },
+  {
+    "data": "2025-02-05",
+    "numeroVendas": 3240,
+    "valorTotal": 1587537.19,
+    "quantidade": 91006.39,
+    "lucro": 625534.6
+  },
+  {
+    "data": "2025-02-06",
+    "numeroVendas": 3188,
+    "valorTotal": 1504404.89,
+    "quantidade": 91405.52,
+    "lucro": 589150.16
+  },
+  {
+    "data": "2025-02-07",
+    "numeroVendas": 3242,
+    "valorTotal": 1350659.26,
+    "quantidade": 83551.53,
+    "lucro": 537354.73
+  },
+  {
+    "data": "2025-02-08",
+    "numeroVendas": 2,
+    "valorTotal": 13113.89,
+    "quantidade": 46,
+    "lucro": 624.49
+  },
+  {
+    "data": "2025-02-10",
+    "numeroVendas": 3641,
+    "valorTotal": 1377882.49,
+    "quantidade": 110319.3,
+    "lucro": 586021.22
+  },
+  {
+    "data": "2025-02-11",
+    "numeroVendas": 3556,
+    "valorTotal": 1626434.75,
+    "quantidade": 106436.91,
+    "lucro": 655145.4
+  },
+  {
+    "data": "2025-02-12",
+    "numeroVendas": 3409,
+    "valorTotal": 1505896.11,
+    "quantidade": 113737,
+    "lucro": 588198.37
+  },
+  {
+    "data": "2025-02-13",
+    "numeroVendas": 3075,
+    "valorTotal": 1379937.32,
+    "quantidade": 99702.1,
+    "lucro": 552100.24
+  },
+  {
+    "data": "2025-02-14",
+    "numeroVendas": 3122,
+    "valorTotal": 1492246.23,
+    "quantidade": 79700.5,
+    "lucro": 557058.85
+  },
+  {
+    "data": "2025-02-17",
+    "numeroVendas": 3897,
+    "valorTotal": 1823172.26,
+    "quantidade": 102661,
+    "lucro": 701260.6
+  },
+  {
+    "data": "2025-02-18",
+    "numeroVendas": 3352,
+    "valorTotal": 1706212.48,
+    "quantidade": 87365,
+    "lucro": 655371.49
+  },
+  {
+    "data": "2025-02-19",
+    "numeroVendas": 3145,
+    "valorTotal": 1579378.72,
+    "quantidade": 94370.45,
+    "lucro": 613061.26
+  },
+  {
+    "data": "2025-02-20",
+    "numeroVendas": 3154,
+    "valorTotal": 1192610.6,
+    "quantidade": 111740,
+    "lucro": 483876.29
+  },
+  {
+    "data": "2025-02-21",
+    "numeroVendas": 3188,
+    "valorTotal": 1377272.19,
+    "quantidade": 83831,
+    "lucro": 551332.36
+  },
+  {
+    "data": "2025-02-24",
+    "numeroVendas": 3671,
+    "valorTotal": 1529956.6,
+    "quantidade": 89628.8,
+    "lucro": 609930.29
+  },
+  {
+    "data": "2025-02-25",
+    "numeroVendas": 3740,
+    "valorTotal": 1641582.89,
+    "quantidade": 98404.7,
+    "lucro": 630366.34
+  },
+  {
+    "data": "2025-02-26",
+    "numeroVendas": 3527,
+    "valorTotal": 1870946.75,
+    "quantidade": 108982.53,
+    "lucro": 700269.78
+  },
+  {
+    "data": "2025-02-27",
+    "numeroVendas": 3395,
+    "valorTotal": 1629835.08,
+    "quantidade": 98727.38,
+    "lucro": 617783.41
+  },
+  {
+    "data": "2025-02-28",
+    "numeroVendas": 3475,
+    "valorTotal": 1637312.25,
+    "quantidade": 124177,
+    "lucro": 595198.83
+  },
+  {
+    "data": "2025-03-03",
+    "numeroVendas": 2917,
+    "valorTotal": 1239978.57,
+    "quantidade": 90615,
+    "lucro": 480076.59
+  },
+  {
+    "data": "2025-03-04",
+    "numeroVendas": 2304,
+    "valorTotal": 855799.69,
+    "quantidade": 70737,
+    "lucro": 325756.02
+  },
+  {
+    "data": "2025-03-05",
+    "numeroVendas": 3217,
+    "valorTotal": 1265955.11,
+    "quantidade": 89122,
+    "lucro": 469711.8
+  },
+  {
+    "data": "2025-03-06",
+    "numeroVendas": 3215,
+    "valorTotal": 1776338.13,
+    "quantidade": 77218.8,
+    "lucro": 666266.43
+  },
+  {
+    "data": "2025-03-07",
+    "numeroVendas": 2961,
+    "valorTotal": 1330610.37,
+    "quantidade": 97368.5,
+    "lucro": 505407
+  },
+  {
+    "data": "2025-03-10",
+    "numeroVendas": 3290,
+    "valorTotal": 1277135.07,
+    "quantidade": 88628.05,
+    "lucro": 515895.35
+  },
+  {
+    "data": "2025-03-11",
+    "numeroVendas": 3685,
+    "valorTotal": 1550886.82,
+    "quantidade": 82556.75,
+    "lucro": 598137.26
+  },
+  {
+    "data": "2025-03-12",
+    "numeroVendas": 3697,
+    "valorTotal": 1468447.83,
+    "quantidade": 95839.3,
+    "lucro": 576372.6
+  },
+  {
+    "data": "2025-03-13",
+    "numeroVendas": 3244,
+    "valorTotal": 1794821.69,
+    "quantidade": 80570.5,
+    "lucro": 670572.14
+  },
+  {
+    "data": "2025-03-14",
+    "numeroVendas": 3087,
+    "valorTotal": 1355939.38,
+    "quantidade": 81826,
+    "lucro": 519179.48
+  },
+  {
+    "data": "2025-03-15",
+    "numeroVendas": 46,
+    "valorTotal": 73946.22,
+    "quantidade": 43197,
+    "lucro": 25385.15
+  },
+  {
+    "data": "2025-03-17",
+    "numeroVendas": 3810,
+    "valorTotal": 1704303.67,
+    "quantidade": 115576,
+    "lucro": 674034.56
+  },
+  {
+    "data": "2025-03-18",
+    "numeroVendas": 3442,
+    "valorTotal": 1890170.04,
+    "quantidade": 93713.75,
+    "lucro": 725155.8
+  },
+  {
+    "data": "2025-03-19",
+    "numeroVendas": 4732,
+    "valorTotal": 3582669.94,
+    "quantidade": 314121.98,
+    "lucro": 1259914.79
+  },
+  {
+    "data": "2025-03-20",
+    "numeroVendas": 3174,
+    "valorTotal": 1566686.32,
+    "quantidade": 77235,
+    "lucro": 571444.76
+  },
+  {
+    "data": "2025-03-21",
+    "numeroVendas": 3215,
+    "valorTotal": 1589954.35,
+    "quantidade": 95995.26,
+    "lucro": 608419.72
+  },
+  {
+    "data": "2025-03-24",
+    "numeroVendas": 3790,
+    "valorTotal": 1538999.78,
+    "quantidade": 101646,
+    "lucro": 598772.57
+  },
+  {
+    "data": "2025-03-25",
+    "numeroVendas": 3587,
+    "valorTotal": 1513744.58,
+    "quantidade": 97500,
+    "lucro": 605771.9
+  },
+  {
+    "data": "2025-03-26",
+    "numeroVendas": 3489,
+    "valorTotal": 1378416.88,
+    "quantidade": 98001.1,
+    "lucro": 510372.22
+  },
+  {
+    "data": "2025-03-27",
+    "numeroVendas": 3293,
+    "valorTotal": 1220910.44,
+    "quantidade": 74203.7,
+    "lucro": 464294
+  },
+  {
+    "data": "2025-03-28",
+    "numeroVendas": 3107,
+    "valorTotal": 1286174.49,
+    "quantidade": 75962.36,
+    "lucro": 473644.82
+  },
+  {
+    "data": "2025-03-31",
+    "numeroVendas": 3543,
+    "valorTotal": 1664495.29,
+    "quantidade": 91889,
+    "lucro": 624064.63
+  },
+  {
+    "data": "2025-04-01",
+    "numeroVendas": 3524,
+    "valorTotal": 1751057.79,
+    "quantidade": 104406.58,
+    "lucro": 637575.07
+  },
+  {
+    "data": "2025-04-02",
+    "numeroVendas": 3603,
+    "valorTotal": 1641230.27,
+    "quantidade": 90721,
+    "lucro": 618656.25
+  },
+  {
+    "data": "2025-04-03",
+    "numeroVendas": 3034,
+    "valorTotal": 1159073.77,
+    "quantidade": 69675.5,
+    "lucro": 441769.2
+  },
+  {
+    "data": "2025-04-04",
+    "numeroVendas": 2848,
+    "valorTotal": 1203077.03,
+    "quantidade": 73897,
+    "lucro": 444875.93
+  },
+  {
+    "data": "2025-04-07",
+    "numeroVendas": 3913,
+    "valorTotal": 1579608.77,
+    "quantidade": 110801.84,
+    "lucro": 610546.44
+  },
+  {
+    "data": "2025-04-08",
+    "numeroVendas": 3521,
+    "valorTotal": 1774778.28,
+    "quantidade": 101675.75,
+    "lucro": 670383.42
+  },
+  {
+    "data": "2025-04-09",
+    "numeroVendas": 3360,
+    "valorTotal": 1596521.4,
+    "quantidade": 77594.5,
+    "lucro": 612817.42
+  },
+  {
+    "data": "2025-04-10",
+    "numeroVendas": 3179,
+    "valorTotal": 1523424.33,
+    "quantidade": 82935,
+    "lucro": 562435.21
+  },
+  {
+    "data": "2025-04-11",
+    "numeroVendas": 2970,
+    "valorTotal": 1734403.04,
+    "quantidade": 73397.5,
+    "lucro": 621071.03
+  },
+  {
+    "data": "2025-04-12",
+    "numeroVendas": 68,
+    "valorTotal": 118798.79,
+    "quantidade": 14309,
+    "lucro": 35323.2
+  },
+  {
+    "data": "2025-04-14",
+    "numeroVendas": 3747,
+    "valorTotal": 1863563.86,
+    "quantidade": 97936,
+    "lucro": 711151.22
+  },
+  {
+    "data": "2025-04-15",
+    "numeroVendas": 3577,
+    "valorTotal": 1635517.4,
+    "quantidade": 105272.21,
+    "lucro": 600047.79
+  },
+  {
+    "data": "2025-04-16",
+    "numeroVendas": 3604,
+    "valorTotal": 1984916.72,
+    "quantidade": 99366.5,
+    "lucro": 736138.06
+  },
+  {
+    "data": "2025-04-17",
+    "numeroVendas": 2972,
+    "valorTotal": 1339732.53,
+    "quantidade": 86717.75,
+    "lucro": 489684.02
+  },
+  {
+    "data": "2025-04-22",
+    "numeroVendas": 3882,
+    "valorTotal": 1559155.26,
+    "quantidade": 104342,
+    "lucro": 597025.93
+  },
+  {
+    "data": "2025-04-23",
+    "numeroVendas": 3437,
+    "valorTotal": 1530089.23,
+    "quantidade": 86495.45,
+    "lucro": 567480.61
+  },
+  {
+    "data": "2025-04-24",
+    "numeroVendas": 3202,
+    "valorTotal": 1339902.58,
+    "quantidade": 88162.9,
+    "lucro": 493454.69
+  },
+  {
+    "data": "2025-04-25",
+    "numeroVendas": 3452,
+    "valorTotal": 1717187.71,
+    "quantidade": 112157.8,
+    "lucro": 641705.41
+  },
+  {
+    "data": "2025-04-28",
+    "numeroVendas": 4010,
+    "valorTotal": 1967225.23,
+    "quantidade": 123731,
+    "lucro": 716811.38
+  },
+  {
+    "data": "2025-04-29",
+    "numeroVendas": 3582,
+    "valorTotal": 1733076.53,
+    "quantidade": 89869.5,
+    "lucro": 641977.21
+  },
+  {
+    "data": "2025-04-30",
+    "numeroVendas": 3364,
+    "valorTotal": 1672018.61,
+    "quantidade": 91102.5,
+    "lucro": 600643.96
+  },
+  {
+    "data": "2025-05-02",
+    "numeroVendas": 3333,
+    "valorTotal": 1319878.62,
+    "quantidade": 78917.5,
+    "lucro": 496908.22
+  },
+  {
+    "data": "2025-05-05",
+    "numeroVendas": 3812,
+    "valorTotal": 1624233.19,
+    "quantidade": 92272,
+    "lucro": 634682.74
+  },
+  {
+    "data": "2025-05-06",
+    "numeroVendas": 3704,
+    "valorTotal": 1613391.03,
+    "quantidade": 92262.5,
+    "lucro": 611635.21
+  },
+  {
+    "data": "2025-05-07",
+    "numeroVendas": 3492,
+    "valorTotal": 1490732.73,
+    "quantidade": 95526.5,
+    "lucro": 576927.07
+  },
+  {
+    "data": "2025-05-08",
+    "numeroVendas": 3461,
+    "valorTotal": 1645148.86,
+    "quantidade": 95713.85,
+    "lucro": 624812.39
+  },
+  {
+    "data": "2025-05-09",
+    "numeroVendas": 3229,
+    "valorTotal": 1526758.9,
+    "quantidade": 90402.5,
+    "lucro": 565560.08
+  },
+  {
+    "data": "2025-05-10",
+    "numeroVendas": 25,
+    "valorTotal": 8397.1,
+    "quantidade": 1687,
+    "lucro": 2819.69
+  },
+  {
+    "data": "2025-05-12",
+    "numeroVendas": 4179,
+    "valorTotal": 1773686.06,
+    "quantidade": 108759.95,
+    "lucro": 663611.9
+  },
+  {
+    "data": "2025-05-13",
+    "numeroVendas": 3812,
+    "valorTotal": 1602017.16,
+    "quantidade": 110372,
+    "lucro": 611917.5
+  },
+  {
+    "data": "2025-05-14",
+    "numeroVendas": 3660,
+    "valorTotal": 1664391.27,
+    "quantidade": 91879.6,
+    "lucro": 611631.43
+  },
+  {
+    "data": "2025-05-15",
+    "numeroVendas": 3471,
+    "valorTotal": 1324071.34,
+    "quantidade": 83232,
+    "lucro": 490165.15
+  },
+  {
+    "data": "2025-05-16",
+    "numeroVendas": 3295,
+    "valorTotal": 1558698.7,
+    "quantidade": 75643.95,
+    "lucro": 571629.56
+  },
+  {
+    "data": "2025-05-19",
+    "numeroVendas": 3752,
+    "valorTotal": 1694813.6,
+    "quantidade": 94167.8,
+    "lucro": 628718.46
+  },
+  {
+    "data": "2025-05-20",
+    "numeroVendas": 3533,
+    "valorTotal": 1531215.21,
+    "quantidade": 98171.1,
+    "lucro": 578362.44
+  },
+  {
+    "data": "2025-05-21",
+    "numeroVendas": 3779,
+    "valorTotal": 1702234.67,
+    "quantidade": 108679.75,
+    "lucro": 628154.54
+  },
+  {
+    "data": "2025-05-22",
+    "numeroVendas": 3392,
+    "valorTotal": 1394746.76,
+    "quantidade": 75715.18,
+    "lucro": 501334.21
+  },
+  {
+    "data": "2025-05-23",
+    "numeroVendas": 3126,
+    "valorTotal": 1098514.31,
+    "quantidade": 73202,
+    "lucro": 407493.51
+  },
+  {
+    "data": "2025-05-26",
+    "numeroVendas": 3786,
+    "valorTotal": 1481354.67,
+    "quantidade": 96636.1,
+    "lucro": 581010.99
+  },
+  {
+    "data": "2025-05-27",
+    "numeroVendas": 3951,
+    "valorTotal": 1747552.23,
+    "quantidade": 91120,
+    "lucro": 630821.14
+  },
+  {
+    "data": "2025-05-28",
+    "numeroVendas": 3709,
+    "valorTotal": 1687485.67,
+    "quantidade": 89656,
+    "lucro": 585664.59
+  },
+  {
+    "data": "2025-05-29",
+    "numeroVendas": 3163,
+    "valorTotal": 1598628.47,
+    "quantidade": 101496,
+    "lucro": 587017.79
+  },
+  {
+    "data": "2025-05-30",
+    "numeroVendas": 3593,
+    "valorTotal": 1903170.5,
+    "quantidade": 85237.33,
+    "lucro": 657756.43
+  },
+  {
+    "data": "2025-06-02",
+    "numeroVendas": 4073,
+    "valorTotal": 1992109.62,
+    "quantidade": 110431,
+    "lucro": 752130.14
+  },
+  {
+    "data": "2025-06-03",
+    "numeroVendas": 3770,
+    "valorTotal": 1672264.91,
+    "quantidade": 111684,
+    "lucro": 624930.33
+  },
+  {
+    "data": "2025-06-04",
+    "numeroVendas": 3821,
+    "valorTotal": 1969830.49,
+    "quantidade": 136451.3,
+    "lucro": 732717
+  },
+  {
+    "data": "2025-06-05",
+    "numeroVendas": 3476,
+    "valorTotal": 1523075.89,
+    "quantidade": 96091.5,
+    "lucro": 556862.52
+  },
+  {
+    "data": "2025-06-06",
+    "numeroVendas": 3184,
+    "valorTotal": 1316037.31,
+    "quantidade": 105808.8,
+    "lucro": 500718.66
+  },
+  {
+    "data": "2025-06-09",
+    "numeroVendas": 3527,
+    "valorTotal": 1389600,
+    "quantidade": 92297,
+    "lucro": 528153.15
+  },
+  {
+    "data": "2025-06-10",
+    "numeroVendas": 3555,
+    "valorTotal": 1721231.36,
+    "quantidade": 86699,
+    "lucro": 621745.08
+  },
+  {
+    "data": "2025-06-11",
+    "numeroVendas": 3620,
+    "valorTotal": 1487672.95,
+    "quantidade": 94592,
+    "lucro": 564879.91
+  },
+  {
+    "data": "2025-06-12",
+    "numeroVendas": 3125,
+    "valorTotal": 1560495.56,
+    "quantidade": 77231,
+    "lucro": 568503.67
+  },
+  {
+    "data": "2025-06-13",
+    "numeroVendas": 3179,
+    "valorTotal": 1638270.79,
+    "quantidade": 78520.2,
+    "lucro": 588969.35
+  },
+  {
+    "data": "2025-06-16",
+    "numeroVendas": 4062,
+    "valorTotal": 1790279.51,
+    "quantidade": 96129,
+    "lucro": 685440.26
+  },
+  {
+    "data": "2025-06-17",
+    "numeroVendas": 3743,
+    "valorTotal": 1748318.42,
+    "quantidade": 96774,
+    "lucro": 641003.35
+  },
+  {
+    "data": "2025-06-18",
+    "numeroVendas": 3570,
+    "valorTotal": 1606352.21,
+    "quantidade": 95032,
+    "lucro": 605507.69
+  },
+  {
+    "data": "2025-06-20",
+    "numeroVendas": 3683,
+    "valorTotal": 1743783.38,
+    "quantidade": 98106.6,
+    "lucro": 644998.51
+  },
+  {
+    "data": "2025-06-23",
+    "numeroVendas": 4184,
+    "valorTotal": 1984572.53,
+    "quantidade": 97987,
+    "lucro": 750068.25
+  },
+  {
+    "data": "2025-06-24",
+    "numeroVendas": 3659,
+    "valorTotal": 1953951.06,
+    "quantidade": 104248,
+    "lucro": 711951.26
+  },
+  {
+    "data": "2025-06-25",
+    "numeroVendas": 3646,
+    "valorTotal": 2110692.09,
+    "quantidade": 112072,
+    "lucro": 752084.22
+  },
+  {
+    "data": "2025-06-26",
+    "numeroVendas": 3406,
+    "valorTotal": 2379403.09,
+    "quantidade": 114738,
+    "lucro": 811722.47
+  },
+  {
+    "data": "2025-06-27",
+    "numeroVendas": 4084,
+    "valorTotal": 2852850.25,
+    "quantidade": 166154.5,
+    "lucro": 986667.33
+  },
+  {
+    "data": "2025-06-30",
+    "numeroVendas": 5815,
+    "valorTotal": 3841109.5,
+    "quantidade": 166753,
+    "lucro": 1340828.34
+  },
+  {
+    "data": "2025-07-01",
+    "numeroVendas": 3266,
+    "valorTotal": 1886144.5,
+    "quantidade": 104306,
+    "lucro": 690036.35
+  },
+  {
+    "data": "2025-07-02",
+    "numeroVendas": 2794,
+    "valorTotal": 991758.56,
+    "quantidade": 67657.5,
+    "lucro": 416475.67
+  },
+  {
+    "data": "2025-07-03",
+    "numeroVendas": 3024,
+    "valorTotal": 1260304.17,
+    "quantidade": 73445.3,
+    "lucro": 504129.45
+  },
+  {
+    "data": "2025-07-04",
+    "numeroVendas": 2827,
+    "valorTotal": 1248666.14,
+    "quantidade": 62790,
+    "lucro": 497947.45
+  },
+  {
+    "data": "2025-07-07",
+    "numeroVendas": 3330,
+    "valorTotal": 1350417.69,
+    "quantidade": 99546.5,
+    "lucro": 552161.56
+  },
+  {
+    "data": "2025-07-08",
+    "numeroVendas": 3254,
+    "valorTotal": 1343814.64,
+    "quantidade": 91729,
+    "lucro": 563502.8
+  },
+  {
+    "data": "2025-07-09",
+    "numeroVendas": 3146,
+    "valorTotal": 1312206.27,
+    "quantidade": 74086.15,
+    "lucro": 547109.28
+  },
+  {
+    "data": "2025-07-10",
+    "numeroVendas": 3054,
+    "valorTotal": 1117279.34,
+    "quantidade": 79712.25,
+    "lucro": 458343.04
+  },
+  {
+    "data": "2025-07-11",
+    "numeroVendas": 2969,
+    "valorTotal": 1431268.99,
+    "quantidade": 70949,
+    "lucro": 542358.68
+  },
+  {
+    "data": "2025-07-14",
+    "numeroVendas": 3764,
+    "valorTotal": 1726571.93,
+    "quantidade": 97518.5,
+    "lucro": 659197.98
+  },
+  {
+    "data": "2025-07-15",
+    "numeroVendas": 3328,
+    "valorTotal": 1559207.29,
+    "quantidade": 78718,
+    "lucro": 603061.59
+  },
+  {
+    "data": "2025-07-16",
+    "numeroVendas": 3689,
+    "valorTotal": 1670973.56,
+    "quantidade": 115505,
+    "lucro": 660823.04
+  },
+  {
+    "data": "2025-07-17",
+    "numeroVendas": 3160,
+    "valorTotal": 1402478.84,
+    "quantidade": 80449.08,
+    "lucro": 556216.06
+  },
+  {
+    "data": "2025-07-18",
+    "numeroVendas": 3008,
+    "valorTotal": 1195322.74,
+    "quantidade": 98666,
+    "lucro": 471000.65
+  },
+  {
+    "data": "2025-07-21",
+    "numeroVendas": 3566,
+    "valorTotal": 1462087.02,
+    "quantidade": 107921.05,
+    "lucro": 582035.3
+  },
+  {
+    "data": "2025-07-22",
+    "numeroVendas": 3407,
+    "valorTotal": 1481644.38,
+    "quantidade": 84135.1,
+    "lucro": 597086.5
+  },
+  {
+    "data": "2025-07-23",
+    "numeroVendas": 3415,
+    "valorTotal": 1738270.48,
+    "quantidade": 86232,
+    "lucro": 680822.96
+  },
+  {
+    "data": "2025-07-24",
+    "numeroVendas": 2816,
+    "valorTotal": 1566780.58,
+    "quantidade": 63814.63,
+    "lucro": 601720.5
+  },
+  {
+    "data": "2025-07-25",
+    "numeroVendas": 3253,
+    "valorTotal": 1600549.5,
+    "quantidade": 92061.5,
+    "lucro": 614232.11
+  },
+  {
+    "data": "2025-07-28",
+    "numeroVendas": 3890,
+    "valorTotal": 1539117.93,
+    "quantidade": 108661.68,
+    "lucro": 622402.33
+  },
+  {
+    "data": "2025-07-29",
+    "numeroVendas": 3488,
+    "valorTotal": 1835483.19,
+    "quantidade": 103995.5,
+    "lucro": 641502.3
+  },
+  {
+    "data": "2025-07-30",
+    "numeroVendas": 3871,
+    "valorTotal": 2061789.17,
+    "quantidade": 103256.6,
+    "lucro": 782727.44
+  },
+  {
+    "data": "2025-07-31",
+    "numeroVendas": 3918,
+    "valorTotal": 2992790.21,
+    "quantidade": 147640.36,
+    "lucro": 1086018.29
+  },
+  {
+    "data": "2025-08-01",
+    "numeroVendas": 3259,
+    "valorTotal": 1640479.17,
+    "quantidade": 76219.86,
+    "lucro": 621918.02
+  },
+  {
+    "data": "2025-08-04",
+    "numeroVendas": 3260,
+    "valorTotal": 1340899.21,
+    "quantidade": 73630,
+    "lucro": 580270.41
+  },
+  {
+    "data": "2025-08-05",
+    "numeroVendas": 3206,
+    "valorTotal": 1493469.33,
+    "quantidade": 83748,
+    "lucro": 620632.84
+  },
+  {
+    "data": "2025-08-06",
+    "numeroVendas": 2995,
+    "valorTotal": 1423891.75,
+    "quantidade": 76428.7,
+    "lucro": 593136.59
+  },
+  {
+    "data": "2025-08-07",
+    "numeroVendas": 2961,
+    "valorTotal": 1393365.2,
+    "quantidade": 79059,
+    "lucro": 535077.33
+  },
+  {
+    "data": "2025-08-08",
+    "numeroVendas": 3056,
+    "valorTotal": 1444395.04,
+    "quantidade": 85183.35,
+    "lucro": 581341.75
+  },
+  {
+    "data": "2025-08-11",
+    "numeroVendas": 3603,
+    "valorTotal": 1759937.11,
+    "quantidade": 91804.55,
+    "lucro": 729440.48
+  },
+  {
+    "data": "2025-08-12",
+    "numeroVendas": 3334,
+    "valorTotal": 1772753.85,
+    "quantidade": 93576.8,
+    "lucro": 729382.26
+  },
+  {
+    "data": "2025-08-13",
+    "numeroVendas": 3444,
+    "valorTotal": 1722299.77,
+    "quantidade": 87518,
+    "lucro": 734545.62
+  },
+  {
+    "data": "2025-08-14",
+    "numeroVendas": 3215,
+    "valorTotal": 1392165.76,
+    "quantidade": 70401,
+    "lucro": 565639.2
+  },
+  {
+    "data": "2025-08-15",
+    "numeroVendas": 3230,
+    "valorTotal": 1902381.08,
+    "quantidade": 81195,
+    "lucro": 779608.18
+  },
+  {
+    "data": "2025-08-18",
+    "numeroVendas": 3680,
+    "valorTotal": 1516260.18,
+    "quantidade": 91087.45,
+    "lucro": 634307.23
+  },
+  {
+    "data": "2025-08-19",
+    "numeroVendas": 3380,
+    "valorTotal": 1697232.89,
+    "quantidade": 86186,
+    "lucro": 670081.24
+  },
+  {
+    "data": "2025-08-20",
+    "numeroVendas": 3629,
+    "valorTotal": 1846971.29,
+    "quantidade": 116219.5,
+    "lucro": 741498.72
+  },
+  {
+    "data": "2025-08-21",
+    "numeroVendas": 3107,
+    "valorTotal": 1352575.03,
+    "quantidade": 69460.27,
+    "lucro": 564374.63
+  },
+  {
+    "data": "2025-08-22",
+    "numeroVendas": 2879,
+    "valorTotal": 1305539.24,
+    "quantidade": 71233,
+    "lucro": 513205.22
+  },
+  {
+    "data": "2025-08-25",
+    "numeroVendas": 3583,
+    "valorTotal": 1666043.44,
+    "quantidade": 89692,
+    "lucro": 669484.05
+  },
+  {
+    "data": "2025-08-26",
+    "numeroVendas": 3481,
+    "valorTotal": 1643213.02,
+    "quantidade": 98499.5,
+    "lucro": 671295.59
+  },
+  {
+    "data": "2025-08-27",
+    "numeroVendas": 3552,
+    "valorTotal": 1672664.91,
+    "quantidade": 95774.95,
+    "lucro": 691651.46
+  },
+  {
+    "data": "2025-08-28",
+    "numeroVendas": 3352,
+    "valorTotal": 1541019.08,
+    "quantidade": 87389,
+    "lucro": 614690.58
+  },
+  {
+    "data": "2025-08-29",
+    "numeroVendas": 3355,
+    "valorTotal": 2086538.19,
+    "quantidade": 93890,
+    "lucro": 803082.89
+  },
+  {
+    "data": "2025-09-01",
+    "numeroVendas": 3480,
+    "valorTotal": 1749054.86,
+    "quantidade": 91188,
+    "lucro": 715980.92
+  },
+  {
+    "data": "2025-09-02",
+    "numeroVendas": 3472,
+    "valorTotal": 1845532.22,
+    "quantidade": 82287.75,
+    "lucro": 749547.02
+  },
+  {
+    "data": "2025-09-03",
+    "numeroVendas": 3643,
+    "valorTotal": 1774067.91,
+    "quantidade": 92008,
+    "lucro": 732008.99
+  },
+  {
+    "data": "2025-09-04",
+    "numeroVendas": 3235,
+    "valorTotal": 1240012.7,
+    "quantidade": 87161,
+    "lucro": 512511.66
+  },
+  {
+    "data": "2025-09-05",
+    "numeroVendas": 3087,
+    "valorTotal": 1324390.35,
+    "quantidade": 76215,
+    "lucro": 538937.34
+  },
+  {
+    "data": "2025-09-08",
+    "numeroVendas": 3994,
+    "valorTotal": 1980128.63,
+    "quantidade": 110327,
+    "lucro": 797648.99
+  },
+  {
+    "data": "2025-09-09",
+    "numeroVendas": 3751,
+    "valorTotal": 1682974.31,
+    "quantidade": 100268.7,
+    "lucro": 680740.5
+  },
+  {
+    "data": "2025-09-10",
+    "numeroVendas": 3886,
+    "valorTotal": 2037460.34,
+    "quantidade": 105469.71,
+    "lucro": 800486.95
+  },
+  {
+    "data": "2025-09-11",
+    "numeroVendas": 3410,
+    "valorTotal": 1747857.88,
+    "quantidade": 84940,
+    "lucro": 708110.23
+  },
+  {
+    "data": "2025-09-12",
+    "numeroVendas": 3083,
+    "valorTotal": 1263413.68,
+    "quantidade": 75599,
+    "lucro": 513436.25
+  },
+  {
+    "data": "2025-09-15",
+    "numeroVendas": 3930,
+    "valorTotal": 1884025.59,
+    "quantidade": 106529,
+    "lucro": 781407.22
+  },
+  {
+    "data": "2025-09-16",
+    "numeroVendas": 3937,
+    "valorTotal": 1857414.64,
+    "quantidade": 117293.49,
+    "lucro": 738457.97
+  },
+  {
+    "data": "2025-09-17",
+    "numeroVendas": 3835,
+    "valorTotal": 1950494.14,
+    "quantidade": 111903.52,
+    "lucro": 809982.83
+  },
+  {
+    "data": "2025-09-18",
+    "numeroVendas": 3522,
+    "valorTotal": 1697963.37,
+    "quantidade": 103463,
+    "lucro": 695660.23
+  },
+  {
+    "data": "2025-09-19",
+    "numeroVendas": 3007,
+    "valorTotal": 1771860.96,
+    "quantidade": 92297,
+    "lucro": 675930.21
+  },
+  {
+    "data": "2025-09-22",
+    "numeroVendas": 3546,
+    "valorTotal": 1491193.14,
+    "quantidade": 88175,
+    "lucro": 611762.45
+  },
+  {
+    "data": "2025-09-23",
+    "numeroVendas": 3658,
+    "valorTotal": 2053369.75,
+    "quantidade": 107608.5,
+    "lucro": 791306.33
+  },
+  {
+    "data": "2025-09-24",
+    "numeroVendas": 4035,
+    "valorTotal": 1968304.32,
+    "quantidade": 98960.75,
+    "lucro": 801055.42
+  },
+  {
+    "data": "2025-09-25",
+    "numeroVendas": 3715,
+    "valorTotal": 1794945.45,
+    "quantidade": 88441.35,
+    "lucro": 720302.91
+  },
+  {
+    "data": "2025-09-26",
+    "numeroVendas": 3146,
+    "valorTotal": 1634906.83,
+    "quantidade": 94151,
+    "lucro": 642041.7
+  },
+  {
+    "data": "2025-09-29",
+    "numeroVendas": 3923,
+    "valorTotal": 1713885.96,
+    "quantidade": 93253.35,
+    "lucro": 704120.12
+  },
+  {
+    "data": "2025-09-30",
+    "numeroVendas": 3933,
+    "valorTotal": 2478549.32,
+    "quantidade": 97837.35,
+    "lucro": 940974.94
+  },
+  {
+    "data": "2025-10-01",
+    "numeroVendas": 3944,
+    "valorTotal": 2080765.74,
+    "quantidade": 109578,
+    "lucro": 815999.87
+  },
+  {
+    "data": "2025-10-02",
+    "numeroVendas": 3419,
+    "valorTotal": 1758730.37,
+    "quantidade": 144312.75,
+    "lucro": 717168.9
+  },
+  {
+    "data": "2025-10-03",
+    "numeroVendas": 3509,
+    "valorTotal": 1780399.42,
+    "quantidade": 125444.53,
+    "lucro": 693219.73
+  },
+  {
+    "data": "2025-10-06",
+    "numeroVendas": 4151,
+    "valorTotal": 2246678.69,
+    "quantidade": 101809,
+    "lucro": 945408.72
+  },
+  {
+    "data": "2025-10-07",
+    "numeroVendas": 3870,
+    "valorTotal": 2254454.85,
+    "quantidade": 106926.35,
+    "lucro": 864624.5
+  },
+  {
+    "data": "2025-10-08",
+    "numeroVendas": 3742,
+    "valorTotal": 1999723.56,
+    "quantidade": 106363.23,
+    "lucro": 763081.54
+  },
+  {
+    "data": "2025-10-09",
+    "numeroVendas": 3565,
+    "valorTotal": 1833317.98,
+    "quantidade": 95455.4,
+    "lucro": 734897.78
+  },
+  {
+    "data": "2025-10-10",
+    "numeroVendas": 3497,
+    "valorTotal": 2220736.77,
+    "quantidade": 100791,
+    "lucro": 891316.46
+  },
+  {
+    "data": "2025-10-13",
+    "numeroVendas": 4063,
+    "valorTotal": 2192625.76,
+    "quantidade": 102899,
+    "lucro": 898052.71
+  },
+  {
+    "data": "2025-10-14",
+    "numeroVendas": 3777,
+    "valorTotal": 1872918.69,
+    "quantidade": 119441,
+    "lucro": 743660.04
+  },
+  {
+    "data": "2025-10-15",
+    "numeroVendas": 3780,
+    "valorTotal": 1987449.15,
+    "quantidade": 105505.25,
+    "lucro": 781579.64
+  },
+  {
+    "data": "2025-10-16",
+    "numeroVendas": 3353,
+    "valorTotal": 1995096.39,
+    "quantidade": 94269,
+    "lucro": 792472.59
+  },
+  {
+    "data": "2025-10-17",
+    "numeroVendas": 3458,
+    "valorTotal": 1715599.51,
+    "quantidade": 86390.37,
+    "lucro": 678545.18
+  },
+  {
+    "data": "2025-10-20",
+    "numeroVendas": 4024,
+    "valorTotal": 1787069.49,
+    "quantidade": 112884,
+    "lucro": 736341.44
+  },
+  {
+    "data": "2025-10-21",
+    "numeroVendas": 4159,
+    "valorTotal": 2237652.76,
+    "quantidade": 111318,
+    "lucro": 873842.85
+  },
+  {
+    "data": "2025-10-22",
+    "numeroVendas": 4062,
+    "valorTotal": 2104295.62,
+    "quantidade": 98498,
+    "lucro": 839600.3
+  },
+  {
+    "data": "2025-10-23",
+    "numeroVendas": 3477,
+    "valorTotal": 1711049.35,
+    "quantidade": 96997,
+    "lucro": 695749.44
+  },
+  {
+    "data": "2025-10-24",
+    "numeroVendas": 3620,
+    "valorTotal": 1793507.77,
+    "quantidade": 117493,
+    "lucro": 708934.38
+  },
+  {
+    "data": "2025-10-27",
+    "numeroVendas": 4299,
+    "valorTotal": 2202919.98,
+    "quantidade": 112031,
+    "lucro": 881794.09
+  },
+  {
+    "data": "2025-10-28",
+    "numeroVendas": 3875,
+    "valorTotal": 1974086.72,
+    "quantidade": 102118,
+    "lucro": 780511.26
+  },
+  {
+    "data": "2025-10-29",
+    "numeroVendas": 4095,
+    "valorTotal": 2209318.29,
+    "quantidade": 128411.3,
+    "lucro": 844511.61
+  },
+  {
+    "data": "2025-10-30",
+    "numeroVendas": 3440,
+    "valorTotal": 1789109.08,
+    "quantidade": 83878,
+    "lucro": 714663.26
+  },
+  {
+    "data": "2025-10-31",
+    "numeroVendas": 3527,
+    "valorTotal": 1950655.06,
+    "quantidade": 87620,
+    "lucro": 741008.36
+  },
+  {
+    "data": "2025-11-03",
+    "numeroVendas": 4254,
+    "valorTotal": 2207505.99,
+    "quantidade": 113456,
+    "lucro": 854483.28
+  },
+  {
+    "data": "2025-11-04",
+    "numeroVendas": 4225,
+    "valorTotal": 2106911.75,
+    "quantidade": 124989,
+    "lucro": 839668.89
+  },
+  {
+    "data": "2025-11-05",
+    "numeroVendas": 4088,
+    "valorTotal": 2092978.77,
+    "quantidade": 121519,
+    "lucro": 817143.09
+  },
+  {
+    "data": "2025-11-06",
+    "numeroVendas": 3855,
+    "valorTotal": 1713500.38,
+    "quantidade": 142395.4,
+    "lucro": 682169.05
+  },
+  {
+    "data": "2025-11-07",
+    "numeroVendas": 3384,
+    "valorTotal": 1557574.7,
+    "quantidade": 94903,
+    "lucro": 598322.21
+  },
+  {
+    "data": "2025-11-10",
+    "numeroVendas": 4260,
+    "valorTotal": 1816365.48,
+    "quantidade": 104446.7,
+    "lucro": 729100.58
+  },
+  {
+    "data": "2025-11-11",
+    "numeroVendas": 3925,
+    "valorTotal": 2170992.51,
+    "quantidade": 115776.4,
+    "lucro": 836284.94
+  },
+  {
+    "data": "2025-11-12",
+    "numeroVendas": 3923,
+    "valorTotal": 2047670.93,
+    "quantidade": 105383.22,
+    "lucro": 830105.8
+  },
+  {
+    "data": "2025-11-13",
+    "numeroVendas": 3914,
+    "valorTotal": 1745196.63,
+    "quantidade": 104708.5,
+    "lucro": 682650.08
+  },
+  {
+    "data": "2025-11-14",
+    "numeroVendas": 3853,
+    "valorTotal": 1876255.98,
+    "quantidade": 107321,
+    "lucro": 739788.58
+  },
+  {
+    "data": "2025-11-17",
+    "numeroVendas": 4214,
+    "valorTotal": 2197620.54,
+    "quantidade": 110691,
+    "lucro": 862474.06
+  },
+  {
+    "data": "2025-11-18",
+    "numeroVendas": 4419,
+    "valorTotal": 2482761.51,
+    "quantidade": 120431,
+    "lucro": 990102.75
+  },
+  {
+    "data": "2025-11-19",
+    "numeroVendas": 3898,
+    "valorTotal": 1771295.73,
+    "quantidade": 98015,
+    "lucro": 713508.79
+  },
+  {
+    "data": "2025-11-21",
+    "numeroVendas": 4162,
+    "valorTotal": 2286846,
+    "quantidade": 144700.82,
+    "lucro": 896758.19
+  },
+  {
+    "data": "2025-11-24",
+    "numeroVendas": 4369,
+    "valorTotal": 2094010.36,
+    "quantidade": 99332.2,
+    "lucro": 838349.01
+  },
+  {
+    "data": "2025-11-25",
+    "numeroVendas": 3923,
+    "valorTotal": 2375744.59,
+    "quantidade": 116544.6,
+    "lucro": 934262.42
+  },
+  {
+    "data": "2025-11-26",
+    "numeroVendas": 4151,
+    "valorTotal": 2159368.26,
+    "quantidade": 104064.2,
+    "lucro": 822238.78
+  },
+  {
+    "data": "2025-11-27",
+    "numeroVendas": 3778,
+    "valorTotal": 1800138.59,
+    "quantidade": 81501,
+    "lucro": 698697.67
+  },
+  {
+    "data": "2025-11-28",
+    "numeroVendas": 3603,
+    "valorTotal": 2323740.65,
+    "quantidade": 96323.9,
+    "lucro": 888482.66
+  },
+  {
+    "data": "2025-11-30",
+    "numeroVendas": 6,
+    "valorTotal": 26364.99,
+    "quantidade": 849,
+    "lucro": 18146.99
+  },
+  {
+    "data": "2025-12-01",
+    "numeroVendas": 4357,
+    "valorTotal": 1773741.89,
+    "quantidade": 107017.35,
+    "lucro": 702765.6
+  },
+  {
+    "data": "2025-12-02",
+    "numeroVendas": 3954,
+    "valorTotal": 1867571.3,
+    "quantidade": 111034,
+    "lucro": 716201.36
+  },
+  {
+    "data": "2025-12-03",
+    "numeroVendas": 3687,
+    "valorTotal": 1987227.45,
+    "quantidade": 86530.23,
+    "lucro": 756117.97
+  },
+  {
+    "data": "2025-12-04",
+    "numeroVendas": 3533,
+    "valorTotal": 1604600.96,
+    "quantidade": 74759,
+    "lucro": 630991.85
+  },
+  {
+    "data": "2025-12-05",
+    "numeroVendas": 3480,
+    "valorTotal": 1581412.65,
+    "quantidade": 85715.45,
+    "lucro": 595954.64
+  },
+  {
+    "data": "2025-12-08",
+    "numeroVendas": 3839,
+    "valorTotal": 1794859.89,
+    "quantidade": 102595.5,
+    "lucro": 698446.01
+  },
+  {
+    "data": "2025-12-09",
+    "numeroVendas": 3872,
+    "valorTotal": 1645966.08,
+    "quantidade": 84866.38,
+    "lucro": 636985.89
+  },
+  {
+    "data": "2025-12-10",
+    "numeroVendas": 3696,
+    "valorTotal": 1556883.38,
+    "quantidade": 88548,
+    "lucro": 605351.22
+  },
+  {
+    "data": "2025-12-11",
+    "numeroVendas": 3391,
+    "valorTotal": 1453468.03,
+    "quantidade": 71736.5,
+    "lucro": 560499.36
+  },
+  {
+    "data": "2025-12-12",
+    "numeroVendas": 3346,
+    "valorTotal": 1215336.37,
+    "quantidade": 72039.8,
+    "lucro": 500855.45
+  },
+  {
+    "data": "2025-12-15",
+    "numeroVendas": 4433,
+    "valorTotal": 1786657.85,
+    "quantidade": 97438.8,
+    "lucro": 705269.86
+  },
+  {
+    "data": "2025-12-16",
+    "numeroVendas": 4118,
+    "valorTotal": 1847130.08,
+    "quantidade": 97173.4,
+    "lucro": 697647.78
+  },
+  {
+    "data": "2025-12-17",
+    "numeroVendas": 3952,
+    "valorTotal": 1883428.04,
+    "quantidade": 81379.4,
+    "lucro": 738332.81
+  },
+  {
+    "data": "2025-12-18",
+    "numeroVendas": 4043,
+    "valorTotal": 1533065.22,
+    "quantidade": 101576.9,
+    "lucro": 617950.75
+  },
+  {
+    "data": "2025-12-19",
+    "numeroVendas": 2169,
+    "valorTotal": 635775.02,
+    "quantidade": 60006.5,
+    "lucro": 249496.51
+  },
+  {
+    "data": "2025-12-20",
+    "numeroVendas": 17,
+    "valorTotal": 8428.3,
+    "quantidade": 1259,
+    "lucro": 4554.38
+  },
+  {
+    "data": "2025-12-29",
+    "numeroVendas": 15,
+    "valorTotal": 11265.5,
+    "quantidade": 880,
+    "lucro": 4386.06
+  },
+  {
+    "data": "2026-01-05",
+    "numeroVendas": 2877,
+    "valorTotal": 1751626.72,
+    "quantidade": 74329.9,
+    "lucro": 666901.17
+  },
+  {
+    "data": "2026-01-06",
+    "numeroVendas": 3056,
+    "valorTotal": 1860825.95,
+    "quantidade": 81477.22,
+    "lucro": 717281.39
+  },
+  {
+    "data": "2026-01-07",
+    "numeroVendas": 2862,
+    "valorTotal": 1638623.23,
+    "quantidade": 83972,
+    "lucro": 630447.74
+  },
+  {
+    "data": "2026-01-08",
+    "numeroVendas": 2400,
+    "valorTotal": 1762514.04,
+    "quantidade": 73013,
+    "lucro": 621708.35
+  },
+  {
+    "data": "2026-01-09",
+    "numeroVendas": 2603,
+    "valorTotal": 1789231.36,
+    "quantidade": 75537.5,
+    "lucro": 697129.32
+  },
+  {
+    "data": "2026-01-11",
+    "numeroVendas": 1,
+    "valorTotal": 40.5,
+    "quantidade": 1,
+    "lucro": 38.69
+  },
+  {
+    "data": "2026-01-12",
+    "numeroVendas": 3167,
+    "valorTotal": 1804925.61,
+    "quantidade": 101460.5,
+    "lucro": 718678.18
+  },
+  {
+    "data": "2026-01-13",
+    "numeroVendas": 2965,
+    "valorTotal": 1565838.49,
+    "quantidade": 76605.5,
+    "lucro": 607775.75
+  },
+  {
+    "data": "2026-01-14",
+    "numeroVendas": 3279,
+    "valorTotal": 1958663.82,
+    "quantidade": 105636,
+    "lucro": 737282.27
+  },
+  {
+    "data": "2026-01-15",
+    "numeroVendas": 2853,
+    "valorTotal": 1408278.1,
+    "quantidade": 77687,
+    "lucro": 523814.72
+  },
+  {
+    "data": "2026-01-16",
+    "numeroVendas": 2781,
+    "valorTotal": 1433045.07,
+    "quantidade": 69206,
+    "lucro": 567015.62
+  },
+  {
+    "data": "2026-01-19",
+    "numeroVendas": 3523,
+    "valorTotal": 1820821.58,
+    "quantidade": 82777.35,
+    "lucro": 695393.31
+  },
+  {
+    "data": "2026-01-20",
+    "numeroVendas": 3230,
+    "valorTotal": 2209188.25,
+    "quantidade": 103660,
+    "lucro": 802312.11
+  },
+  {
+    "data": "2026-01-21",
+    "numeroVendas": 3236,
+    "valorTotal": 1892723.22,
+    "quantidade": 98187,
+    "lucro": 717664.18
+  },
+  {
+    "data": "2026-01-22",
+    "numeroVendas": 3063,
+    "valorTotal": 1615209.12,
+    "quantidade": 88433.35,
+    "lucro": 615612.71
+  },
+  {
+    "data": "2026-01-23",
+    "numeroVendas": 3061,
+    "valorTotal": 1737244.94,
+    "quantidade": 88890,
+    "lucro": 645566.6
+  },
+  {
+    "data": "2026-01-24",
+    "numeroVendas": 1,
+    "valorTotal": 234,
+    "quantidade": 1,
+    "lucro": 78.31
+  },
+  {
+    "data": "2026-01-26",
+    "numeroVendas": 3621,
+    "valorTotal": 2321890.12,
+    "quantidade": 109704,
+    "lucro": 876751.46
+  },
+  {
+    "data": "2026-01-27",
+    "numeroVendas": 3492,
+    "valorTotal": 2019328.15,
+    "quantidade": 92500,
+    "lucro": 792943.58
+  },
+  {
+    "data": "2026-01-28",
+    "numeroVendas": 3538,
+    "valorTotal": 1990384.82,
+    "quantidade": 95406.7,
+    "lucro": 750082.35
+  },
+  {
+    "data": "2026-01-29",
+    "numeroVendas": 2936,
+    "valorTotal": 1666420.56,
+    "quantidade": 69973,
+    "lucro": 625986.3
+  },
+  {
+    "data": "2026-01-30",
+    "numeroVendas": 3294,
+    "valorTotal": 2454468.67,
+    "quantidade": 114038,
+    "lucro": 871506.19
+  },
+  {
+    "data": "2026-02-02",
+    "numeroVendas": 3337,
+    "valorTotal": 1794771.21,
+    "quantidade": 89298,
+    "lucro": 696540.32
+  },
+  {
+    "data": "2026-02-03",
+    "numeroVendas": 3340,
+    "valorTotal": 1484156.78,
+    "quantidade": 95745.15,
+    "lucro": 615062.15
+  },
+  {
+    "data": "2026-02-04",
+    "numeroVendas": 3269,
+    "valorTotal": 1518657.25,
+    "quantidade": 75817.35,
+    "lucro": 631683.98
+  },
+  {
+    "data": "2026-02-05",
+    "numeroVendas": 3008,
+    "valorTotal": 1125881.93,
+    "quantidade": 74828.07,
+    "lucro": 467681.57
+  },
+  {
+    "data": "2026-02-06",
+    "numeroVendas": 2914,
+    "valorTotal": 1323287.91,
+    "quantidade": 58679.74,
+    "lucro": 521230.54
+  },
+  {
+    "data": "2026-02-09",
+    "numeroVendas": 3243,
+    "valorTotal": 1454084.33,
+    "quantidade": 70889,
+    "lucro": 603157.55
+  },
+  {
+    "data": "2026-02-10",
+    "numeroVendas": 3322,
+    "valorTotal": 1641842.22,
+    "quantidade": 92527.2,
+    "lucro": 663386.01
+  },
+  {
+    "data": "2026-02-11",
+    "numeroVendas": 3393,
+    "valorTotal": 1645136.48,
+    "quantidade": 85520,
+    "lucro": 654651.55
+  },
+  {
+    "data": "2026-02-12",
+    "numeroVendas": 3678,
+    "valorTotal": 1732338.71,
+    "quantidade": 105806,
+    "lucro": 674294.46
+  },
+  {
+    "data": "2026-02-13",
+    "numeroVendas": 3109,
+    "valorTotal": 1434396.48,
+    "quantidade": 80711,
+    "lucro": 567630.41
+  },
+  {
+    "data": "2026-02-16",
+    "numeroVendas": 2620,
+    "valorTotal": 994421.3,
+    "quantidade": 74706,
+    "lucro": 402688.08
+  },
+  {
+    "data": "2026-02-17",
+    "numeroVendas": 913,
+    "valorTotal": 696465.01,
+    "quantidade": 25916,
+    "lucro": 253472.82
+  },
+  {
+    "data": "2026-02-18",
+    "numeroVendas": 4119,
+    "valorTotal": 2026229.57,
+    "quantidade": 129064.5,
+    "lucro": 801146.5
+  },
+  {
+    "data": "2026-02-19",
+    "numeroVendas": 3261,
+    "valorTotal": 1408691.55,
+    "quantidade": 89459,
+    "lucro": 551005.66
+  },
+  {
+    "data": "2026-02-20",
+    "numeroVendas": 3479,
+    "valorTotal": 1666166.71,
+    "quantidade": 87599,
+    "lucro": 635081.49
+  },
+  {
+    "data": "2026-02-23",
+    "numeroVendas": 3752,
+    "valorTotal": 1680819.75,
+    "quantidade": 92134.5,
+    "lucro": 657105.78
+  },
+  {
+    "data": "2026-02-24",
+    "numeroVendas": 3936,
+    "valorTotal": 1736793.77,
+    "quantidade": 95137.5,
+    "lucro": 680049.67
+  },
+  {
+    "data": "2026-02-25",
+    "numeroVendas": 3598,
+    "valorTotal": 1810869,
+    "quantidade": 87188.35,
+    "lucro": 701947.34
+  },
+  {
+    "data": "2026-02-26",
+    "numeroVendas": 2984,
+    "valorTotal": 1812487.1,
+    "quantidade": 81292,
+    "lucro": 611103.71
+  },
+  {
+    "data": "2026-02-27",
+    "numeroVendas": 3364,
+    "valorTotal": 2308543.91,
+    "quantidade": 103097,
+    "lucro": 803785.02
+  },
+  {
+    "data": "2026-03-02",
+    "numeroVendas": 3563,
+    "valorTotal": 1946159.08,
+    "quantidade": 88840.4,
+    "lucro": 708405.79
+  },
+  {
+    "data": "2026-03-03",
+    "numeroVendas": 3683,
+    "valorTotal": 1920188.04,
+    "quantidade": 91684,
+    "lucro": 718139.44
+  },
+  {
+    "data": "2026-03-04",
+    "numeroVendas": 3568,
+    "valorTotal": 1731735.51,
+    "quantidade": 91016,
+    "lucro": 673004.05
+  },
+  {
+    "data": "2026-03-05",
+    "numeroVendas": 3470,
+    "valorTotal": 1502568.76,
+    "quantidade": 75387,
+    "lucro": 575760.25
+  },
+  {
+    "data": "2026-03-06",
+    "numeroVendas": 3225,
+    "valorTotal": 1452734.5,
+    "quantidade": 81392,
+    "lucro": 550192.63
+  },
+  {
+    "data": "2026-03-07",
+    "numeroVendas": 2,
+    "valorTotal": 45.33,
+    "quantidade": 3,
+    "lucro": 33.28
+  },
+  {
+    "data": "2026-03-09",
+    "numeroVendas": 3741,
+    "valorTotal": 1561642.57,
+    "quantidade": 91394,
+    "lucro": 604333.77
+  },
+  {
+    "data": "2026-03-10",
+    "numeroVendas": 3748,
+    "valorTotal": 2017466.26,
+    "quantidade": 92494,
+    "lucro": 778108.02
+  },
+  {
+    "data": "2026-03-11",
+    "numeroVendas": 3875,
+    "valorTotal": 1967020.09,
+    "quantidade": 102607,
+    "lucro": 735906.1
+  },
+  {
+    "data": "2026-03-12",
+    "numeroVendas": 3406,
+    "valorTotal": 1618843.36,
+    "quantidade": 93276,
+    "lucro": 606935.54
+  },
+  {
+    "data": "2026-03-13",
+    "numeroVendas": 3474,
+    "valorTotal": 1848179.03,
+    "quantidade": 81593.9,
+    "lucro": 679288.25
+  },
+  {
+    "data": "2026-03-16",
+    "numeroVendas": 3708,
+    "valorTotal": 1655426.95,
+    "quantidade": 101486.68,
+    "lucro": 635766.37
+  },
+  {
+    "data": "2026-03-17",
+    "numeroVendas": 3904,
+    "valorTotal": 1877196.07,
+    "quantidade": 167458.7,
+    "lucro": 694481.11
+  },
+  {
+    "data": "2026-03-18",
+    "numeroVendas": 3835,
+    "valorTotal": 2237911.7,
+    "quantidade": 133649.5,
+    "lucro": 816180.34
+  },
+  {
+    "data": "2026-03-19",
+    "numeroVendas": 3889,
+    "valorTotal": 1978005.94,
+    "quantidade": 124725,
+    "lucro": 718385.75
+  },
+  {
+    "data": "2026-03-20",
+    "numeroVendas": 3276,
+    "valorTotal": 1524152.44,
+    "quantidade": 92758,
+    "lucro": 570488.71
+  },
+  {
+    "data": "2026-03-23",
+    "numeroVendas": 3735,
+    "valorTotal": 1917506.34,
+    "quantidade": 100617.5,
+    "lucro": 712552.99
+  },
+  {
+    "data": "2026-03-24",
+    "numeroVendas": 3519,
+    "valorTotal": 1895692.99,
+    "quantidade": 114360,
+    "lucro": 683117.5
+  },
+  {
+    "data": "2026-03-25",
+    "numeroVendas": 3582,
+    "valorTotal": 1745343.9,
+    "quantidade": 97336,
+    "lucro": 674250.21
+  },
+  {
+    "data": "2026-03-26",
+    "numeroVendas": 3441,
+    "valorTotal": 1516467.81,
+    "quantidade": 87126,
+    "lucro": 561786.94
+  },
+  {
+    "data": "2026-03-27",
+    "numeroVendas": 3134,
+    "valorTotal": 1494507.79,
+    "quantidade": 80954.15,
+    "lucro": 546749.92
+  },
+  {
+    "data": "2026-03-28",
+    "numeroVendas": 2,
+    "valorTotal": 128.6,
+    "quantidade": 6,
+    "lucro": 91.73
+  },
+  {
+    "data": "2026-03-29",
+    "numeroVendas": 2,
+    "valorTotal": 83.3,
+    "quantidade": 5,
+    "lucro": 56.01
+  },
+  {
+    "data": "2026-03-30",
+    "numeroVendas": 3707,
+    "valorTotal": 1917407.59,
+    "quantidade": 86362,
+    "lucro": 724521.6
+  },
+  {
+    "data": "2026-03-31",
+    "numeroVendas": 4252,
+    "valorTotal": 3149688.1,
+    "quantidade": 121836.7,
+    "lucro": 1104519.5
+  },
+  {
+    "data": "2026-04-01",
+    "numeroVendas": 3584,
+    "valorTotal": 2302418.61,
+    "quantidade": 100869.8,
+    "lucro": 848992.14
+  },
+  {
+    "data": "2026-04-02",
+    "numeroVendas": 3516,
+    "valorTotal": 2171048.01,
+    "quantidade": 81408,
+    "lucro": 805923.04
+  },
+  {
+    "data": "2026-04-04",
+    "numeroVendas": 3,
+    "valorTotal": 8720.06,
+    "quantidade": 35,
+    "lucro": 486.58
+  },
+  {
+    "data": "2026-04-05",
+    "numeroVendas": 2,
+    "valorTotal": 66,
+    "quantidade": 6,
+    "lucro": 46.23
+  },
+  {
+    "data": "2026-04-06",
+    "numeroVendas": 3578,
+    "valorTotal": 1673008.61,
+    "quantidade": 91349,
+    "lucro": 633756.57
+  },
+  {
+    "data": "2026-04-07",
+    "numeroVendas": 3725,
+    "valorTotal": 2406712.33,
+    "quantidade": 92321,
+    "lucro": 877780.89
+  },
+  {
+    "data": "2026-04-08",
+    "numeroVendas": 3816,
+    "valorTotal": 2003738.17,
+    "quantidade": 109791,
+    "lucro": 797516.33
+  },
+  {
+    "data": "2026-04-09",
+    "numeroVendas": 3401,
+    "valorTotal": 1830235.62,
+    "quantidade": 68108,
+    "lucro": 703571.28
+  },
+  {
+    "data": "2026-04-10",
+    "numeroVendas": 3349,
+    "valorTotal": 1769289.1,
+    "quantidade": 78085,
+    "lucro": 653941.36
+  },
+  {
+    "data": "2026-04-11",
+    "numeroVendas": 1,
+    "valorTotal": 24.25,
+    "quantidade": 2,
+    "lucro": 17.66
+  },
+  {
+    "data": "2026-04-12",
+    "numeroVendas": 3,
+    "valorTotal": 132,
+    "quantidade": 12,
+    "lucro": 91.65
+  },
+  {
+    "data": "2026-04-13",
+    "numeroVendas": 3904,
+    "valorTotal": 1730556.51,
+    "quantidade": 88790.5,
+    "lucro": 691526.13
+  },
+  {
+    "data": "2026-04-14",
+    "numeroVendas": 3752,
+    "valorTotal": 2120903.73,
+    "quantidade": 106258,
+    "lucro": 821190.12
+  },
+  {
+    "data": "2026-04-15",
+    "numeroVendas": 3660,
+    "valorTotal": 2027507.46,
+    "quantidade": 106094,
+    "lucro": 774847.11
+  },
+  {
+    "data": "2026-04-16",
+    "numeroVendas": 3218,
+    "valorTotal": 1693188.09,
+    "quantidade": 83777,
+    "lucro": 651186.66
+  },
+  {
+    "data": "2026-04-17",
+    "numeroVendas": 3202,
+    "valorTotal": 1670921.53,
+    "quantidade": 84838,
+    "lucro": 641696.36
+  },
+  {
+    "data": "2026-04-18",
+    "numeroVendas": 16,
+    "valorTotal": 11887.32,
+    "quantidade": 1618,
+    "lucro": 2629.41
+  },
+  {
+    "data": "2026-04-19",
+    "numeroVendas": 3,
+    "valorTotal": 163.99,
+    "quantidade": 4,
+    "lucro": 98.97
+  },
+  {
+    "data": "2026-04-20",
+    "numeroVendas": 3759,
+    "valorTotal": 1983484.06,
+    "quantidade": 113893,
+    "lucro": 731932.51
+  },
+  {
+    "data": "2026-04-21",
+    "numeroVendas": 6,
+    "valorTotal": 302.99,
+    "quantidade": 22,
+    "lucro": 219.31
+  },
+  {
+    "data": "2026-04-22",
+    "numeroVendas": 4349,
+    "valorTotal": 2025771.29,
+    "quantidade": 118347,
+    "lucro": 795794.54
+  },
+  {
+    "data": "2026-04-23",
+    "numeroVendas": 3514,
+    "valorTotal": 2155702.16,
+    "quantidade": 99262,
+    "lucro": 738291.89
+  },
+  {
+    "data": "2026-04-24",
+    "numeroVendas": 3702,
+    "valorTotal": 2012024.85,
+    "quantidade": 102552,
+    "lucro": 741725.35
+  },
+  {
+    "data": "2026-04-27",
+    "numeroVendas": 4022,
+    "valorTotal": 2237086.4,
+    "quantidade": 124087,
+    "lucro": 867745.57
+  },
+  {
+    "data": "2026-04-28",
+    "numeroVendas": 3531,
+    "valorTotal": 2132134.9,
+    "quantidade": 97336,
+    "lucro": 803158.47
+  },
+  {
+    "data": "2026-04-29",
+    "numeroVendas": 3742,
+    "valorTotal": 2455169.73,
+    "quantidade": 125862.9,
+    "lucro": 918160.16
+  },
+  {
+    "data": "2026-04-30",
+    "numeroVendas": 4015,
+    "valorTotal": 2795381.28,
+    "quantidade": 146328,
+    "lucro": 1029355.04
+  },
+  {
+    "data": "2026-05-01",
+    "numeroVendas": 2,
+    "valorTotal": 50,
+    "quantidade": 4,
+    "lucro": 36.82
+  },
+  {
+    "data": "2026-05-02",
+    "numeroVendas": 2,
+    "valorTotal": 48.14,
+    "quantidade": 4,
+    "lucro": 34.15
+  },
+  {
+    "data": "2026-05-03",
+    "numeroVendas": 2,
+    "valorTotal": 47,
+    "quantidade": 4,
+    "lucro": 33.09
+  },
+  {
+    "data": "2026-05-04",
+    "numeroVendas": 3590,
+    "valorTotal": 2062703.59,
+    "quantidade": 79942,
+    "lucro": 824839.01
+  },
+  {
+    "data": "2026-05-05",
+    "numeroVendas": 3266,
+    "valorTotal": 1533810.5,
+    "quantidade": 85404,
+    "lucro": 647297.59
+  },
+  {
+    "data": "2026-05-06",
+    "numeroVendas": 3293,
+    "valorTotal": 1814370.14,
+    "quantidade": 78301.98,
+    "lucro": 749200.41
+  },
+  {
+    "data": "2026-05-07",
+    "numeroVendas": 2910,
+    "valorTotal": 1322311.46,
+    "quantidade": 66796,
+    "lucro": 539708.33
+  },
+  {
+    "data": "2026-05-08",
+    "numeroVendas": 3338,
+    "valorTotal": 1747962.02,
+    "quantidade": 90447,
+    "lucro": 689620.14
+  },
+  {
+    "data": "2026-05-09",
+    "numeroVendas": 2,
+    "valorTotal": 89.98,
+    "quantidade": 3,
+    "lucro": 72.86
+  },
+  {
+    "data": "2026-05-11",
+    "numeroVendas": 3515,
+    "valorTotal": 1838259.77,
+    "quantidade": 99971,
+    "lucro": 726813.1
+  },
+  {
+    "data": "2026-05-12",
+    "numeroVendas": 3358,
+    "valorTotal": 1674490.27,
+    "quantidade": 98490.04,
+    "lucro": 676097.58
+  },
+  {
+    "data": "2026-05-13",
+    "numeroVendas": 3485,
+    "valorTotal": 1499013,
+    "quantidade": 102857.9,
+    "lucro": 606253
+  },
+  {
+    "data": "2026-05-14",
+    "numeroVendas": 3280,
+    "valorTotal": 1707542.04,
+    "quantidade": 75666.22,
+    "lucro": 657257.78
+  },
+  {
+    "data": "2026-05-15",
+    "numeroVendas": 3264,
+    "valorTotal": 1553178.16,
+    "quantidade": 72377,
+    "lucro": 605907.68
+  },
+  {
+    "data": "2026-05-16",
+    "numeroVendas": 1,
+    "valorTotal": 22.9,
+    "quantidade": 1,
+    "lucro": 17.42
+  },
+  {
+    "data": "2026-05-17",
+    "numeroVendas": 1,
+    "valorTotal": 92,
+    "quantidade": 4,
+    "lucro": 76.16
+  },
+  {
+    "data": "2026-05-18",
+    "numeroVendas": 3664,
+    "valorTotal": 1964298.54,
+    "quantidade": 85569,
+    "lucro": 775675.18
+  },
+  {
+    "data": "2026-05-19",
+    "numeroVendas": 3661,
+    "valorTotal": 1722973.4,
+    "quantidade": 84788,
+    "lucro": 674857.53
+  },
+  {
+    "data": "2026-05-20",
+    "numeroVendas": 3802,
+    "valorTotal": 2007791.2,
+    "quantidade": 110383,
+    "lucro": 779165.83
+  },
+  {
+    "data": "2026-05-21",
+    "numeroVendas": 3333,
+    "valorTotal": 1640396.71,
+    "quantidade": 77087,
+    "lucro": 620094.93
+  },
+  {
+    "data": "2026-05-22",
+    "numeroVendas": 3124,
+    "valorTotal": 1679520.72,
+    "quantidade": 82453,
+    "lucro": 597517.73
+  },
+  {
+    "data": "2026-05-23",
+    "numeroVendas": 22,
+    "valorTotal": 11842.39,
+    "quantidade": 255,
+    "lucro": 5648.04
+  },
+  {
+    "data": "2026-05-24",
+    "numeroVendas": 4,
+    "valorTotal": 145.94,
+    "quantidade": 9,
+    "lucro": 92.3
+  },
+  {
+    "data": "2026-05-25",
+    "numeroVendas": 3646,
+    "valorTotal": 2029672.1,
+    "quantidade": 85487,
+    "lucro": 752914.78
+  },
+  {
+    "data": "2026-05-26",
+    "numeroVendas": 3587,
+    "valorTotal": 1973374.13,
+    "quantidade": 96160,
+    "lucro": 725394.48
+  },
+  {
+    "data": "2026-05-27",
+    "numeroVendas": 3767,
+    "valorTotal": 1959938.07,
+    "quantidade": 100877.5,
+    "lucro": 729443.31
+  },
+  {
+    "data": "2026-05-28",
+    "numeroVendas": 3209,
+    "valorTotal": 1681528.4,
+    "quantidade": 85454.8,
+    "lucro": 581916.92
+  },
+  {
+    "data": "2026-05-29",
+    "numeroVendas": 3242,
+    "valorTotal": 1860504.27,
+    "quantidade": 77979,
+    "lucro": 658006.54
+  },
+  {
+    "data": "2026-05-30",
+    "numeroVendas": 2,
+    "valorTotal": 46.28,
+    "quantidade": 3,
+    "lucro": 33.4
+  },
+  {
+    "data": "2026-05-31",
+    "numeroVendas": 3,
+    "valorTotal": 70.07,
+    "quantidade": 6,
+    "lucro": 47.96
+  },
+  {
+    "data": "2026-06-01",
+    "numeroVendas": 3841,
+    "valorTotal": 2170615.76,
+    "quantidade": 109747,
+    "lucro": 808248.13
+  },
+  {
+    "data": "2026-06-02",
+    "numeroVendas": 3807,
+    "valorTotal": 1831060.24,
+    "quantidade": 143481,
+    "lucro": 689682.29
+  },
+  {
+    "data": "2026-06-03",
+    "numeroVendas": 3720,
+    "valorTotal": 1712791.53,
+    "quantidade": 78540,
+    "lucro": 657207.54
+  },
+  {
+    "data": "2026-06-04",
+    "numeroVendas": 5,
+    "valorTotal": 144,
+    "quantidade": 12,
+    "lucro": 100
+  },
+  {
+    "data": "2026-06-05",
+    "numeroVendas": 3516,
+    "valorTotal": 1525695.79,
+    "quantidade": 77752.3,
+    "lucro": 573534.03
+  },
+  {
+    "data": "2026-06-06",
+    "numeroVendas": 3,
+    "valorTotal": 208.6,
+    "quantidade": 6,
+    "lucro": 119.37
+  },
+  {
+    "data": "2026-06-07",
+    "numeroVendas": 5,
+    "valorTotal": 255.44,
+    "quantidade": 9,
+    "lucro": 147.55
+  },
+  {
+    "data": "2026-06-08",
+    "numeroVendas": 4032,
+    "valorTotal": 1928538.66,
+    "quantidade": 131846,
+    "lucro": 749517.82
+  },
+  {
+    "data": "2026-06-09",
+    "numeroVendas": 3686,
+    "valorTotal": 1916967.22,
+    "quantidade": 103076,
+    "lucro": 727101.93
+  },
+  {
+    "data": "2026-06-10",
+    "numeroVendas": 3791,
+    "valorTotal": 1813853.17,
+    "quantidade": 113848,
+    "lucro": 679496.18
+  },
+  {
+    "data": "2026-06-11",
+    "numeroVendas": 3193,
+    "valorTotal": 1579013.93,
+    "quantidade": 90396,
+    "lucro": 594658.09
+  },
+  {
+    "data": "2026-06-12",
+    "numeroVendas": 3344,
+    "valorTotal": 1593509.05,
+    "quantidade": 112812,
+    "lucro": 602328.14
+  },
+  {
+    "data": "2026-06-14",
+    "numeroVendas": 1,
+    "valorTotal": 30.99,
+    "quantidade": 2,
+    "lucro": 23.67
+  },
+  {
+    "data": "2026-06-15",
+    "numeroVendas": 3788,
+    "valorTotal": 1950748.38,
+    "quantidade": 101090.5,
+    "lucro": 760358.54
+  },
+  {
+    "data": "2026-06-16",
+    "numeroVendas": 3739,
+    "valorTotal": 2092672.44,
+    "quantidade": 91515.5,
+    "lucro": 775441.92
+  },
+  {
+    "data": "2026-06-17",
+    "numeroVendas": 3903,
+    "valorTotal": 2065263.6,
+    "quantidade": 95487,
+    "lucro": 768531.25
+  },
+  {
+    "data": "2026-06-18",
+    "numeroVendas": 3202,
+    "valorTotal": 2002369.6,
+    "quantidade": 88659,
+    "lucro": 702075.82
+  },
+  {
+    "data": "2026-06-19",
+    "numeroVendas": 3658,
+    "valorTotal": 1818802.71,
+    "quantidade": 129682,
+    "lucro": 680438.59
+  },
+  {
+    "data": "2026-06-22",
+    "numeroVendas": 3746,
+    "valorTotal": 1955410.45,
+    "quantidade": 124457,
+    "lucro": 736136.99
+  },
+  {
+    "data": "2026-06-23",
+    "numeroVendas": 3823,
+    "valorTotal": 1939392.45,
+    "quantidade": 115261.9,
+    "lucro": 736986.37
+  },
+  {
+    "data": "2026-06-24",
+    "numeroVendas": 3665,
+    "valorTotal": 1830512.92,
+    "quantidade": 115150,
+    "lucro": 689789.92
+  },
+  {
+    "data": "2026-06-25",
+    "numeroVendas": 3205,
+    "valorTotal": 1551875.86,
+    "quantidade": 92909.8,
+    "lucro": 566015.97
+  }
+]

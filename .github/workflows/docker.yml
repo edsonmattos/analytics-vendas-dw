@@ -1,0 +1,55 @@
+name: Docker (bônus)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Dockerfile"
+      - "nginx.conf"
+      - "src/**"
+      - "package*.json"
+      - ".github/workflows/docker.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-push:
+    name: Build e publicação da imagem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build da imagem Docker
+        run: docker build -t app:ci .
+
+      - name: Smoke test do container
+        run: |
+          docker run -d --name app-ci -p 8080:80 app:ci
+          for i in $(seq 1 10); do
+            if curl -sf http://localhost:8080/ > /dev/null; then
+              echo "Container respondendo corretamente."
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Container não respondeu a tempo." >&2
+          docker logs app-ci
+          exit 1
+
+      - name: Login no GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar imagem no GHCR
+        run: |
+          IMAGE=ghcr.io/${{ github.repository }}
+          docker tag app:ci "$IMAGE:latest"
+          docker tag app:ci "$IMAGE:${{ github.sha }}"
+          docker push "$IMAGE:latest"
+          docker push "$IMAGE:${{ github.sha }}"

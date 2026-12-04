@@ -1,0 +1,162 @@
+[
+  {
+    "mes": "2024-11",
+    "numeroVendas": 68084,
+    "valorTotal": 30636339.43,
+    "quantidade": 1739450.9,
+    "lucro": 12313110.79,
+    "ticketMedio": 449.98
+  },
+  {
+    "mes": "2024-12",
+    "numeroVendas": 47840,
+    "valorTotal": 20673010.06,
+    "quantidade": 1092784.46,
+    "lucro": 8199072.77,
+    "ticketMedio": 432.13
+  },
+  {
+    "mes": "2025-01",
+    "numeroVendas": 60972,
+    "valorTotal": 30686824.81,
+    "quantidade": 1668949.44,
+    "lucro": 12293768.98,
+    "ticketMedio": 503.29
+  },
+  {
+    "mes": "2025-02",
+    "numeroVendas": 68128,
+    "valorTotal": 31181024.19,
+    "quantidade": 1977412.86,
+    "lucro": 12178925.11,
+    "ticketMedio": 457.68
+  },
+  {
+    "mes": "2025-03",
+    "numeroVendas": 70845,
+    "valorTotal": 32926384.66,
+    "quantidade": 2133523.05,
+    "lucro": 12468649.61,
+    "ticketMedio": 464.77
+  },
+  {
+    "mes": "2025-04",
+    "numeroVendas": 68849,
+    "valorTotal": 32424359.13,
+    "quantidade": 1884567.28,
+    "lucro": 12051573.45,
+    "ticketMedio": 470.95
+  },
+  {
+    "mes": "2025-05",
+    "numeroVendas": 75257,
+    "valorTotal": 32991121.05,
+    "quantidade": 1930750.61,
+    "lucro": 12248635.04,
+    "ticketMedio": 438.38
+  },
+  {
+    "mes": "2025-06",
+    "numeroVendas": 75182,
+    "valorTotal": 38281900.92,
+    "quantidade": 2137799.9,
+    "lucro": 13969881.47,
+    "ticketMedio": 509.19
+  },
+  {
+    "mes": "2025-07",
+    "numeroVendas": 76237,
+    "valorTotal": 35774927.12,
+    "quantidade": 2092796.7,
+    "lucro": 13930911.33,
+    "ticketMedio": 469.26
+  },
+  {
+    "mes": "2025-08",
+    "numeroVendas": 69561,
+    "valorTotal": 33614094.54,
+    "quantidade": 1798195.93,
+    "lucro": 13644664.28,
+    "ticketMedio": 483.23
+  },
+  {
+    "mes": "2025-09",
+    "numeroVendas": 79228,
+    "valorTotal": 38941806.35,
+    "quantidade": 2105377.48,
+    "lucro": 15662411.19,
+    "ticketMedio": 491.52
+  },
+  {
+    "mes": "2025-10",
+    "numeroVendas": 86706,
+    "valorTotal": 45698161,
+    "quantidade": 2450433.18,
+    "lucro": 18136984.66,
+    "ticketMedio": 527.05
+  },
+  {
+    "mes": "2025-11",
+    "numeroVendas": 76204,
+    "valorTotal": 38852844.34,
+    "quantidade": 2107350.95,
+    "lucro": 15272737.83,
+    "ticketMedio": 509.85
+  },
+  {
+    "mes": "2025-12",
+    "numeroVendas": 55902,
+    "valorTotal": 24186818.01,
+    "quantidade": 1324556.21,
+    "lucro": 9421807.52,
+    "ticketMedio": 432.66
+  },
+  {
+    "mes": "2026-01",
+    "numeroVendas": 61839,
+    "valorTotal": 36701526.32,
+    "quantidade": 1762496.02,
+    "lucro": 13881970.29,
+    "ticketMedio": 593.5
+  },
+  {
+    "mes": "2026-02",
+    "numeroVendas": 64639,
+    "valorTotal": 31296040.97,
+    "quantidade": 1695415.36,
+    "lucro": 12192704.6,
+    "ticketMedio": 484.17
+  },
+  {
+    "mes": "2026-03",
+    "numeroVendas": 79741,
+    "valorTotal": 40476102.05,
+    "quantidade": 2198368.52,
+    "lucro": 15073055.78,
+    "ticketMedio": 507.59
+  },
+  {
+    "mes": "2026-04",
+    "numeroVendas": 73373,
+    "valorTotal": 41217579.05,
+    "quantidade": 2021056.2,
+    "lucro": 15531681.31,
+    "ticketMedio": 561.75
+  },
+  {
+    "mes": "2026-05",
+    "numeroVendas": 68375,
+    "valorTotal": 35286093.19,
+    "quantidade": 1736784.44,
+    "lucro": 13624074.02,
+    "ticketMedio": 516.07
+  },
+  {
+    "mes": "2026-06",
+    "numeroVendas": 65673,
+    "valorTotal": 33279732.79,
+    "quantidade": 1915740,
+    "lucro": 12497940.13,
+    "ticketMedio": 506.75
+  }
+]

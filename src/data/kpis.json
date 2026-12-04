@@ -1,0 +1,13 @@
+{
+  "totalVendas": 1392635,
+  "valorTotal": 685126689.98,
+  "quantidadeTotal": 37773809.48,
+  "lucroTotal": 264594560.14,
+  "ticketMedio": 491.96,
+  "totalClientes": 31749,
+  "totalProdutos": 15042,
+  "totalLojas": 12,
+  "totalVendedores": 129,
+  "periodoInicio": "2024-11-04",
+  "periodoFim": "2026-06-25"
+}

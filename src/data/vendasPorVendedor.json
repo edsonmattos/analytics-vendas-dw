@@ -1,0 +1,352 @@
+[
+  {
+    "vendedor": "Otávio Xavier Martins",
+    "numeroVendas": 39993,
+    "valorTotal": 33046638.53,
+    "lucro": 12287579.98,
+    "ticketMedio": 826.31
+  },
+  {
+    "vendedor": "Rafael Cardoso Machado",
+    "numeroVendas": 54986,
+    "valorTotal": 31884449.34,
+    "lucro": 12956357.96,
+    "ticketMedio": 579.86
+  },
+  {
+    "vendedor": "Rodrigo Moreira Ferreira",
+    "numeroVendas": 30131,
+    "valorTotal": 24646051.49,
+    "lucro": 8953852.53,
+    "ticketMedio": 817.96
+  },
+  {
+    "vendedor": "Aline Ribeiro Alves",
+    "numeroVendas": 26015,
+    "valorTotal": 23569618.92,
+    "lucro": 8498950.24,
+    "ticketMedio": 906
+  },
+  {
+    "vendedor": "Rafael Soares Cavalcanti",
+    "numeroVendas": 28867,
+    "valorTotal": 22941773.66,
+    "lucro": 8919251.73,
+    "ticketMedio": 794.74
+  },
+  {
+    "vendedor": "Pedro Duarte Fernandes",
+    "numeroVendas": 32383,
+    "valorTotal": 21876877.66,
+    "lucro": 8472281.63,
+    "ticketMedio": 675.57
+  },
+  {
+    "vendedor": "Gustavo Ribeiro Silva",
+    "numeroVendas": 25452,
+    "valorTotal": 21571267.44,
+    "lucro": 7988733.64,
+    "ticketMedio": 847.53
+  },
+  {
+    "vendedor": "Tatiane Marques Lima",
+    "numeroVendas": 11333,
+    "valorTotal": 20775533.26,
+    "lucro": 7324085.33,
+    "ticketMedio": 1833.19
+  },
+  {
+    "vendedor": "Viviane Machado Silva",
+    "numeroVendas": 35569,
+    "valorTotal": 20429589.06,
+    "lucro": 7880449.57,
+    "ticketMedio": 574.37
+  },
+  {
+    "vendedor": "Carlos Batista Farias",
+    "numeroVendas": 42159,
+    "valorTotal": 20128347,
+    "lucro": 8234426.63,
+    "ticketMedio": 477.44
+  },
+  {
+    "vendedor": "Mariana Lopes Nunes",
+    "numeroVendas": 27651,
+    "valorTotal": 17397902.38,
+    "lucro": 6416834.03,
+    "ticketMedio": 629.2
+  },
+  {
+    "vendedor": "Elaine Tavares Cavalcanti",
+    "numeroVendas": 34153,
+    "valorTotal": 17382102.61,
+    "lucro": 6974393.64,
+    "ticketMedio": 508.95
+  },
+  {
+    "vendedor": "Francisco Borges Andrade",
+    "numeroVendas": 18283,
+    "valorTotal": 15940310,
+    "lucro": 5781138.36,
+    "ticketMedio": 871.87
+  },
+  {
+    "vendedor": "Fernanda Rezende Siqueira",
+    "numeroVendas": 30793,
+    "valorTotal": 14621068.71,
+    "lucro": 5731920.2,
+    "ticketMedio": 474.82
+  },
+  {
+    "vendedor": "Felipe Lopes Siqueira",
+    "numeroVendas": 34493,
+    "valorTotal": 14595822.42,
+    "lucro": 5790277.62,
+    "ticketMedio": 423.15
+  },
+  {
+    "vendedor": "Maria Pires Freitas",
+    "numeroVendas": 32900,
+    "valorTotal": 14586106.62,
+    "lucro": 5870592.45,
+    "ticketMedio": 443.35
+  },
+  {
+    "vendedor": "Diego Alves Almeida",
+    "numeroVendas": 28008,
+    "valorTotal": 13564000.18,
+    "lucro": 5283587.38,
+    "ticketMedio": 484.29
+  },
+  {
+    "vendedor": "Diego Prado Batista",
+    "numeroVendas": 17568,
+    "valorTotal": 13229193.66,
+    "lucro": 4789319.77,
+    "ticketMedio": 753.03
+  },
+  {
+    "vendedor": "Maria Souza Pereira",
+    "numeroVendas": 19035,
+    "valorTotal": 12898661.39,
+    "lucro": 4729451.91,
+    "ticketMedio": 677.63
+  },
+  {
+    "vendedor": "João Nascimento Pires",
+    "numeroVendas": 26969,
+    "valorTotal": 12271325.27,
+    "lucro": 4915240.28,
+    "ticketMedio": 455.02
+  },
+  {
+    "vendedor": "Antônio Moraes Correia",
+    "numeroVendas": 11496,
+    "valorTotal": 11699548.78,
+    "lucro": 4208908.35,
+    "ticketMedio": 1017.71
+  },
+  {
+    "vendedor": "Jéssica Cavalcanti Vasconcelos",
+    "numeroVendas": 18171,
+    "valorTotal": 11618376.3,
+    "lucro": 4352485.98,
+    "ticketMedio": 639.39
+  },
+  {
+    "vendedor": "Mariana Souza Santos",
+    "numeroVendas": 16248,
+    "valorTotal": 11379021.98,
+    "lucro": 4078025.57,
+    "ticketMedio": 700.33
+  },
+  {
+    "vendedor": "Luiz Pereira Pereira",
+    "numeroVendas": 29621,
+    "valorTotal": 10652326.72,
+    "lucro": 4505763.4,
+    "ticketMedio": 359.62
+  },
+  {
+    "vendedor": "Daniela Moura Duarte",
+    "numeroVendas": 21131,
+    "valorTotal": 10648458.54,
+    "lucro": 4164093.22,
+    "ticketMedio": 503.93
+  },
+  {
+    "vendedor": "Cristina Marques Santana",
+    "numeroVendas": 10270,
+    "valorTotal": 10397692.16,
+    "lucro": 3895697.48,
+    "ticketMedio": 1012.43
+  },
+  {
+    "vendedor": "Rodrigo Souza Duarte",
+    "numeroVendas": 14332,
+    "valorTotal": 10297805.71,
+    "lucro": 3909674.22,
+    "ticketMedio": 718.52
+  },
+  {
+    "vendedor": "Fernanda Borges Fernandes",
+    "numeroVendas": 15590,
+    "valorTotal": 9469773.05,
+    "lucro": 3412167.79,
+    "ticketMedio": 607.43
+  },
+  {
+    "vendedor": "Raquel Alves Bueno",
+    "numeroVendas": 30311,
+    "valorTotal": 8692157.11,
+    "lucro": 3759100.15,
+    "ticketMedio": 286.77
+  },
+  {
+    "vendedor": "Roberto Rezende Pires",
+    "numeroVendas": 14197,
+    "valorTotal": 8674739.89,
+    "lucro": 3187275.98,
+    "ticketMedio": 611.03
+  },
+  {
+    "vendedor": "Ana Barbosa Nunes",
+    "numeroVendas": 12569,
+    "valorTotal": 8296622.16,
+    "lucro": 3187602.28,
+    "ticketMedio": 660.09
+  },
+  {
+    "vendedor": "Roberto Tavares Xavier",
+    "numeroVendas": 19871,
+    "valorTotal": 7351724.58,
+    "lucro": 2996043.61,
+    "ticketMedio": 369.97
+  },
+  {
+    "vendedor": "Vinícius Silva Fontes",
+    "numeroVendas": 24818,
+    "valorTotal": 7061550.5,
+    "lucro": 3105678.01,
+    "ticketMedio": 284.53
+  },
+  {
+    "vendedor": "João Bueno Dias",
+    "numeroVendas": 11520,
+    "valorTotal": 6847318.08,
+    "lucro": 2437990.89,
+    "ticketMedio": 594.39
+  },
+  {
+    "vendedor": "Gustavo Rocha Moura",
+    "numeroVendas": 15662,
+    "valorTotal": 6675987.57,
+    "lucro": 2631805.66,
+    "ticketMedio": 426.25
+  },
+  {
+    "vendedor": "Guilherme Alves Oliveira",
+    "numeroVendas": 10642,
+    "valorTotal": 6309512.37,
+    "lucro": 2317567.36,
+    "ticketMedio": 592.89
+  },
+  {
+    "vendedor": "Bruna Dias Souza",
+    "numeroVendas": 30913,
+    "valorTotal": 6226036.4,
+    "lucro": 2701565.98,
+    "ticketMedio": 201.41
+  },
+  {
+    "vendedor": "Carla Siqueira Souza",
+    "numeroVendas": 14160,
+    "valorTotal": 6066444.62,
+    "lucro": 2456821.22,
+    "ticketMedio": 428.42
+  },
+  {
+    "vendedor": "Guilherme Nunes Ferreira",
+    "numeroVendas": 18848,
+    "valorTotal": 5767828.67,
+    "lucro": 2374577.24,
+    "ticketMedio": 306.02
+  },
+  {
+    "vendedor": "Sérgio Alves Pires",
+    "numeroVendas": 27614,
+    "valorTotal": 5170173.22,
+    "lucro": 2265228.81,
+    "ticketMedio": 187.23
+  },
+  {
+    "vendedor": "Isabela Farias Xavier",
+    "numeroVendas": 13750,
+    "valorTotal": 5048602.1,
+    "lucro": 1987060.84,
+    "ticketMedio": 367.17
+  },
+  {
+    "vendedor": "Paula Pires Prado",
+    "numeroVendas": 20329,
+    "valorTotal": 4974017.12,
+    "lucro": 2123164.5,
+    "ticketMedio": 244.68
+  },
+  {
+    "vendedor": "Pedro Andrade Barbosa",
+    "numeroVendas": 12537,
+    "valorTotal": 4949087.76,
+    "lucro": 2016524.25,
+    "ticketMedio": 394.76
+  },
+  {
+    "vendedor": "Otávio Almeida Fontes",
+    "numeroVendas": 22305,
+    "valorTotal": 4878832.75,
+    "lucro": 1987245.46,
+    "ticketMedio": 218.73
+  },
+  {
+    "vendedor": "Bruno Souza Gonçalves",
+    "numeroVendas": 8455,
+    "valorTotal": 4793414.39,
+    "lucro": 1732225.86,
+    "ticketMedio": 566.93
+  },
+  {
+    "vendedor": "Letícia Pereira Pereira",
+    "numeroVendas": 33859,
+    "valorTotal": 4739005.17,
+    "lucro": 2207518.77,
+    "ticketMedio": 139.96
+  },
+  {
+    "vendedor": "Marcelo Correia Ferreira",
+    "numeroVendas": 14173,
+    "valorTotal": 4715502.15,
+    "lucro": 1861203.33,
+    "ticketMedio": 332.71
+  },
+  {
+    "vendedor": "Roberto Marques Dias",
+    "numeroVendas": 10503,
+    "valorTotal": 4428401.47,
+    "lucro": 1766738.19,
+    "ticketMedio": 421.63
+  },
+  {
+    "vendedor": "Patrícia Rezende Prado",
+    "numeroVendas": 81,
+    "valorTotal": 4208849.41,
+    "lucro": 1399876.52,
+    "ticketMedio": 51961.1
+  },
+  {
+    "vendedor": "Raquel Andrade Siqueira",
+    "numeroVendas": 10328,
+    "valorTotal": 4148813.17,
+    "lucro": 1593867.38,
+    "ticketMedio": 401.71
+  }
+]

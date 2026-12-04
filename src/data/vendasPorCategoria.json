@@ -1,0 +1,65 @@
+[
+  {
+    "categoria": "Chapas",
+    "numeroVendas": 540304,
+    "valorTotal": 574568080.44,
+    "quantidade": 2943592.4,
+    "lucro": 210144059.17
+  },
+  {
+    "categoria": "Acessórios",
+    "numeroVendas": 509550,
+    "valorTotal": 58437597.4,
+    "quantidade": 18089135.57,
+    "lucro": 28470002.09
+  },
+  {
+    "categoria": "Fitas De Borda",
+    "numeroVendas": 336941,
+    "valorTotal": 40456838.71,
+    "quantidade": 16723850.51,
+    "lucro": 22328632.37
+  },
+  {
+    "categoria": "Máquinas",
+    "numeroVendas": 694,
+    "valorTotal": 8790147.44,
+    "quantidade": 739,
+    "lucro": 3612472.7
+  },
+  {
+    "categoria": "Portas Premium",
+    "numeroVendas": 4974,
+    "valorTotal": 2617192.1,
+    "quantidade": 14535,
+    "lucro": 19147.71
+  },
+  {
+    "categoria": "Pisos",
+    "numeroVendas": 164,
+    "valorTotal": 242302.53,
+    "quantidade": 1911,
+    "lucro": 21814.05
+  },
+  {
+    "categoria": "Outros",
+    "numeroVendas": 1,
+    "valorTotal": 10000,
+    "quantidade": 1,
+    "lucro": -2000
+  },
+  {
+    "categoria": "Portas",
+    "numeroVendas": 6,
+    "valorTotal": 4501.36,
+    "quantidade": 42,
+    "lucro": 411.06
+  },
+  {
+    "categoria": "Aramados",
+    "numeroVendas": 1,
+    "valorTotal": 30,
+    "quantidade": 3,
+    "lucro": 21
+  }
+]
