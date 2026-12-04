@@ -33,7 +33,7 @@ jobs:
             exit 1
           fi
 
-          if ! grep -qi "Flow Analytics" /tmp/resposta.html; then
+          if ! grep -qi "Analytics de Vendas" /tmp/resposta.html; then
             echo "Conteúdo esperado não encontrado na página." >&2
             echo "disponivel=false" >> "$GITHUB_OUTPUT"
             exit 1
