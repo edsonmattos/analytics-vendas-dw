@@ -3,6 +3,7 @@ import { HashRouter, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { RequireAuth } from "./components/RequireAuth";
 import { Login } from "./pages/Login";
+import { Home } from "./pages/Home";
 
 const Dashboard = lazy(() => import("./pages/Dashboard").then((m) => ({ default: m.Dashboard })));
 const Produtos = lazy(() => import("./pages/Produtos").then((m) => ({ default: m.Produtos })));
@@ -14,8 +15,9 @@ export default function App() {
     <HashRouter>
       <Suspense fallback={null}>
         <Routes>
+          <Route path="/" element={<Home />} />
           <Route path="login" element={<Login />} />
-          <Route element={<RequireAuth />}>
+          <Route path="painel" element={<RequireAuth />}>
             <Route element={<Layout />}>
               <Route index element={<Dashboard />} />
               <Route path="produtos" element={<Produtos />} />

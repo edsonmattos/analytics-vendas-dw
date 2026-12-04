@@ -3,10 +3,10 @@ import { meta } from "../lib/data";
 import { sair } from "../lib/auth";
 
 const links = [
-  { to: "/", label: "Visão geral" },
-  { to: "/produtos", label: "Produtos" },
-  { to: "/vendas", label: "Vendas" },
-  { to: "/clientes", label: "Clientes" },
+  { to: "/painel", label: "Visão geral" },
+  { to: "/painel/produtos", label: "Produtos" },
+  { to: "/painel/vendas", label: "Vendas" },
+  { to: "/painel/clientes", label: "Clientes" },
 ];
 
 export function Layout() {
@@ -28,7 +28,7 @@ export function Layout() {
             <NavLink
               key={link.to}
               to={link.to}
-              end={link.to === "/"}
+              end={link.to === "/painel"}
               className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
             >
               {link.label}
