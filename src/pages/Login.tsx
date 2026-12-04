@@ -11,7 +11,7 @@ export function Login() {
   const [erro, setErro] = useState("");
 
   if (estaAutenticado()) {
-    const destino = (location.state as { from?: { pathname?: string } } | null)?.from?.pathname ?? "/";
+    const destino = (location.state as { from?: { pathname?: string } } | null)?.from?.pathname ?? "/painel";
     return <Navigate to={destino} replace />;
   }
 
@@ -19,7 +19,7 @@ export function Login() {
     event.preventDefault();
     if (autenticar(email, senha)) {
       setErro("");
-      navigate("/", { replace: true });
+      navigate("/painel", { replace: true });
     } else {
       setErro("E-mail ou senha inválidos.");
     }

@@ -26,6 +26,7 @@ A interface já prevê um espaço reservado para anúncios/conteúdo patrocinado
 
 | Página | Funcionalidade |
 |---|---|
+| Início | Tela inicial pública, com botão de acesso que direciona ao login |
 | Login | Autenticação, obrigatória antes de acessar o painel |
 | Visão geral | KPIs gerais, faturamento mensal (linha) e faturamento por categoria (barras) |
 | Produtos | Ranking Top 100 com **curva ABC**, busca por produto/categoria, distribuição ABC (donut) |
@@ -36,7 +37,7 @@ Toda a navegação acontece client-side (SPA com `react-router-dom`, `HashRouter
 
 ### Acesso (login de teste)
 
-O acesso ao painel exige login. Não há backend de autenticação real — é uma simulação apenas no client (`src/lib/auth.ts`), usada para demonstrar o fluxo de autenticação, já que todos os dados exibidos já são públicos e estáticos.
+O acesso ao painel exige login. Não há backend de autenticação real — é uma simulação apenas no client (`src/lib/auth.ts`), usada para demonstrar o fluxo **tela inicial → login → painel**, já que todos os dados exibidos já são públicos e estáticos.
 
 ```
 e-mail: admin@analytics_vendas.com

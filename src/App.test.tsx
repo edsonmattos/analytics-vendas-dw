@@ -5,16 +5,39 @@ import App from "./App";
 
 const STORAGE_KEY = "analytics-vendas.autenticado";
 
-describe("App (acesso não autenticado)", () => {
+describe("App (tela inicial)", () => {
   beforeEach(() => {
     window.location.hash = "";
     localStorage.removeItem(STORAGE_KEY);
   });
 
-  it("redireciona para o login quando não autenticado", async () => {
+  it("mostra a tela inicial (landing page) com botão de entrar", async () => {
     render(<App />);
-    expect(await screen.findByRole("heading", { name: "Analytics de Vendas" })).toBeInTheDocument();
-    expect(screen.getByLabelText("E-mail")).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: "Decisões de vendas guiadas por dados, em tempo real" }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Entrar" })).toBeInTheDocument();
+  });
+
+  it("vai da tela inicial para o login", async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(await screen.findByRole("button", { name: "Entrar" }));
+
+    expect(await screen.findByLabelText("E-mail")).toBeInTheDocument();
+  });
+});
+
+describe("App (acesso não autenticado)", () => {
+  beforeEach(() => {
+    window.location.hash = "#/login";
+    localStorage.removeItem(STORAGE_KEY);
+  });
+
+  it("redireciona para o painel quando acessa uma rota protegida sem login", async () => {
+    window.location.hash = "#/painel";
+    render(<App />);
+    expect(await screen.findByLabelText("E-mail")).toBeInTheDocument();
   });
 
   it("mostra erro com credenciais inválidas", async () => {
@@ -44,7 +67,7 @@ describe("App (acesso não autenticado)", () => {
 
 describe("App (navegação autenticada)", () => {
   beforeEach(() => {
-    window.location.hash = "";
+    window.location.hash = "#/painel";
     localStorage.setItem(STORAGE_KEY, "1");
   });
 
