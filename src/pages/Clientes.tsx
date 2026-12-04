@@ -19,7 +19,7 @@ export function Clientes() {
     <>
       <header className="page-header">
         <h1 className="page-title">Clientes</h1>
-        <p className="page-subtitle">Top 50 clientes por faturamento (DM_PESSOA)</p>
+        <p className="page-subtitle">Top 50 clientes por faturamento</p>
       </header>
 
       <AdSlot />

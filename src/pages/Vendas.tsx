@@ -14,7 +14,7 @@ export function Vendas() {
       </header>
 
       <div className="grid-2">
-        <SectionCard title="Top 10 vendedores" hint="Ranking por faturamento (DM_VENDEDOR)">
+        <SectionCard title="Top 10 vendedores" hint="Ranking por faturamento">
           <ResponsiveContainer width="100%" height={320}>
             <BarChart data={topVendedores} layout="vertical" margin={{ left: 24 }}>
               <CartesianGrid stroke="#232d41" horizontal={false} />
@@ -29,7 +29,7 @@ export function Vendas() {
           </ResponsiveContainer>
         </SectionCard>
 
-        <SectionCard title="Faturamento por região (UF do cliente)" hint="Endereço do cliente (DM_ENDERECO)">
+        <SectionCard title="Faturamento por região (UF do cliente)" hint="Distribuição geográfica das vendas">
           <ResponsiveContainer width="100%" height={320}>
             <BarChart data={vendasPorRegiao}>
               <CartesianGrid stroke="#232d41" vertical={false} />
@@ -45,7 +45,7 @@ export function Vendas() {
         </SectionCard>
       </div>
 
-      <SectionCard title="Lojas" hint={`${formatNumber(vendasPorLoja.length)} lojas (DM_EMPRESA)`}>
+      <SectionCard title="Lojas" hint={`${formatNumber(vendasPorLoja.length)} lojas`}>
         <div className="table-scroll">
           <table className="data-table">
             <thead>

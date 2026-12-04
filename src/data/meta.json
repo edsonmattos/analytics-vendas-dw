@@ -1,12 +1,3 @@
 {
-  "geradoEm": "2026-12-04T06:10:30.742Z",
-  "origem": "MySQL local — schema em estrela intcon_basedemo (cópia anonimizada de flow_onboard)",
-  "fato": "FT_VENDAS",
-  "dimensoes": [
-    "DM_PRODUTO",
-    "DM_PESSOA",
-    "DM_VENDEDOR",
-    "DM_EMPRESA",
-    "DM_ENDERECO"
-  ]
+  "geradoEm": "2026-12-04T08:53:19.911Z"
 }

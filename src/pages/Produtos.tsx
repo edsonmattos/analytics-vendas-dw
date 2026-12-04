@@ -62,7 +62,7 @@ export function Produtos() {
               </thead>
               <tbody>
                 {produtosFiltrados.map((p) => (
-                  <tr key={p.produto}>
+                  <tr key={p.id}>
                     <td>{p.produto}</td>
                     <td>{p.categoria}</td>
                     <td className="text-right">{formatCurrency(p.valorTotal)}</td>

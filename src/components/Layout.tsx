@@ -13,8 +13,7 @@ export function Layout() {
     <div className="app-shell">
       <aside className="sidebar">
         <div className="brand">
-          <span className="brand-title">Flow Analytics</span>
-          <span className="brand-subtitle">DW em esquema estrela</span>
+          <span className="brand-title">Analytics de Vendas</span>
         </div>
         <nav className="nav-list">
           {links.map((link) => (
@@ -29,11 +28,7 @@ export function Layout() {
           ))}
         </nav>
         <div className="sidebar-footer">
-          Fato: {meta.fato}
-          <br />
-          Dimensões: {meta.dimensoes.length}
-          <br />
-          Dados gerados em {new Date(meta.geradoEm).toLocaleDateString("pt-BR")}
+          Dados atualizados em {new Date(meta.geradoEm).toLocaleDateString("pt-BR")}
         </div>
       </aside>
       <main className="main-content">
