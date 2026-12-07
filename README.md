@@ -20,7 +20,7 @@ O verdadeiro "produto" entregue é o **processo**: Git com branches e Pull Reque
 - ranking de vendedores, lojas e clientes;
 - distribuição geográfica de vendas por UF.
 
-A interface já prevê um espaço reservado para anúncios/conteúdo patrocinado (não implementado), compatível com um eventual modelo de monetização.
+A interface já possui espaços reservados para anúncios/conteúdo patrocinado (landing page e páginas internas do painel), compatíveis com um eventual modelo de monetização.
 
 ## 3. Funcionalidades
 
@@ -89,12 +89,12 @@ Workflow principal: [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ```
 Commit/PR → Dependências (npm audit) → Qualidade (lint + typecheck) → Secret scanning
-          → Testes (Vitest + cobertura) → Build (Vite) → Deploy (GitHub Pages)
+          → Testes (Vitest + cobertura) → Build (Vite) → E2E (Playwright) → Deploy (GitHub Pages)
 ```
 
 - Disparado em `push` e `pull_request` para `main`.
-- Cada etapa é um job independente, com dependências (`needs`) entre eles — uma falha em qualidade, segurança ou testes **interrompe o pipeline** e impede o deploy.
-- O deploy (`job: deploy`) só roda em `push` direto para `main` (nunca em PRs de outras branches).
+- Cada etapa é um job independente, com dependências (`needs`) entre eles — uma falha em qualidade, segurança, testes ou e2e **interrompe o pipeline** e impede o deploy.
+- O deploy (`job: deploy`) só roda em `push` direto para `main` (nunca em PRs de outras branches), e só depois que o build e os testes e2e passarem.
 
 Workflows complementares:
 
@@ -106,7 +106,7 @@ Workflows complementares:
 
 - **Unitários:** `src/lib/format.test.ts`, `etl/abc.test.ts` (classificação da curva ABC).
 - **Componentes:** `src/components/KpiCard.test.tsx`, `src/pages/Dashboard.test.tsx`, `src/pages/Produtos.test.tsx` (busca/filtro), `src/App.test.tsx` (navegação entre rotas).
-- **End-to-end (Playwright):** [`e2e/navegacao.spec.ts`](e2e/navegacao.spec.ts) — sobe a build de produção localmente e valida navegação e busca em um navegador real. Roda no CI; localmente requer `npx playwright install chromium`.
+- **End-to-end (Playwright):** [`e2e/navegacao.spec.ts`](e2e/navegacao.spec.ts) — sobe a build de produção localmente e valida landing page, login, navegação, busca e logout em um navegador real. Roda no job `e2e` do CI (gate obrigatório antes do deploy); localmente requer `npx playwright install chromium`.
 
 ```bash
 npm run test       # Vitest (unitário + componentes)
