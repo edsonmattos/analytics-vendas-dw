@@ -43,7 +43,7 @@ jobs:
 
       - name: Abrir issue em caso de indisponibilidade
         if: failure()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const titulo = "🔴 Aplicação indisponível no monitoramento automático";
@@ -70,7 +70,7 @@ jobs:
 
       - name: Fechar issue após recuperação
         if: success()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const titulo = "🔴 Aplicação indisponível no monitoramento automático";
