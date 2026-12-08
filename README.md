@@ -27,7 +27,7 @@ A interface já possui espaços reservados para anúncios/conteúdo patrocinado 
 | Página | Funcionalidade |
 |---|---|
 | Início | Tela inicial pública, com botão de acesso que direciona ao login |
-| Login | Autenticação, obrigatória antes de acessar o painel |
+| Login | Autenticação obrigatória para acessar o painel |
 | Visão geral | KPIs gerais, faturamento mensal (linha) e faturamento por categoria (barras) |
 | Produtos | Ranking Top 100 com **curva ABC**, busca por produto/categoria, distribuição ABC (donut) |
 | Vendas | Ranking de vendedores, faturamento por região (UF do cliente), tabela de lojas |
@@ -62,7 +62,7 @@ senha:  !Qwerty
 Banco de dados relacional (local)
         │  npm run etl  (mysql2 + queries de agregação)
         ▼
-src/data/*.json  (agregações estáticas, committadas no repositório)
+src/data/*.json  (agregações estáticas, versionadas no repositório)
         │  import estático (bundle time)
         ▼
 SPA React/Vite  →  build (dist/)  →  GitHub Pages
@@ -81,7 +81,7 @@ Fluxo baseado em **GitHub Flow**:
 - `fix/<descrição>` — correções de bugs.
 - `chore/<descrição>` — manutenção (dependências, configuração, CI).
 
-Todo o trabalho é feito em branches curtas a partir de `main`, com Pull Request para revisão e para que o pipeline de CI valide a mudança antes do merge. O histórico de commits e PRs é uma das evidências da evolução incremental do projeto ao longo do semestre.
+Todo o trabalho é feito em branches curtas a partir de `main`, com Pull Request para revisão e para que o pipeline de CI valide a mudança antes do merge. A proteção da `main` é aplicada de verdade por um **ruleset** do GitHub (**Settings → Rules**), que exige Pull Request e os status checks do CI passando antes de liberar o merge, além de bloquear force-push e deleção da branch. O histórico de commits e PRs é uma das evidências da evolução incremental do projeto ao longo do semestre.
 
 ## 7. Pipeline CI/CD
 
@@ -176,7 +176,7 @@ Essa separação é intencional: o pipeline de **CI/CD** valida se uma *nova ver
 
 ## 14. Docker (opcional — bônus)
 
-- [`Dockerfile`](Dockerfile): build multi-stage — estágio 1 compila a SPA (`node:24-alpine`), estágio 2 serve o `dist/` com `nginx:alpine`.
+- [`Dockerfile`](Dockerfile): build multi-stage — estágio 1 compila a SPA (`node:24-alpine`), estágio 2 serve o `dist/` com `nginx:1.27-alpine`.
 - [`nginx.conf`](nginx.conf): fallback de rota para `index.html` (SPA) e cache para assets estáticos.
 - [`docker.yml`](.github/workflows/docker.yml): builda a imagem, roda um *smoke test* (`curl` no container) e publica em `ghcr.io/<repositório>` a cada push em `main`.
 
